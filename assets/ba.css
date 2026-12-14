@@ -188,3 +188,10 @@ html, body { overflow-x: clip; }
 #tp-bank p.err { color: var(--ida-red); }
 .seminar-links .btn { margin: 0.15rem 0; } #seminar-cards { display: flex; flex-direction: column; gap: 1.2rem; }
 .qb-form [hidden], .exam-main [hidden] { display: none !important; }
+
+.cd-clock { margin-top: 0.6rem; color: var(--main-blue); }
+.cd-now { font: 700 clamp(2rem, 6vw, 3.5rem)/1.1 ui-monospace, Menlo, monospace; }
+.cd-left { font-size: clamp(1rem, 2.4vw, 1.6rem); font-weight: 600; margin-top: 0.3rem; }
+.cd-left.low { color: var(--ida-red); }
+.code-display:fullscreen .cd-now { font-size: 12vh; }
+.code-display:fullscreen .cd-left { font-size: 4.5vh; }

@@ -150,7 +150,20 @@
 
     // ---------------------------------------------------------- instructor panel (index pages)
     const isInstructor = email => (CFG.INSTRUCTORS || []).map(e => e.toLowerCase()).includes(String(email || '').toLowerCase());
-    let codeTimer = null;
+    let codeTimer = null, clockTimer = null, examInfo = null, clockSkew = 0;
+    const hhmm = ms => new Date(ms).toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' });
+    // big clock on the projected code screen: current time and, while the exam is open, the closing time and the time left
+    function clockTick() {
+        const c = $('tp-clock');
+        if (!c) { clearInterval(clockTimer); return; }
+        const now = Date.now() + clockSkew;
+        let html = `<div class="cd-now">${new Date(now).toLocaleTimeString('en-GB')}</div>`;
+        if (examInfo && examInfo.open && examInfo.closeAt) {
+            const s = Math.max(0, Math.round((examInfo.closeAt - now) / 1000)), h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), sec = s % 60;
+            html += `<div class="cd-left${s < 300 ? ' low' : ''}">Exam closes at ${hhmm(examInfo.closeAt)} · time left ${h ? h + ':' + String(m).padStart(2, '0') : m}:${String(sec).padStart(2, '0')}</div>`;
+        }
+        c.innerHTML = html;
+    }
 
     function renderTeacher() {
         const box = $('teacher-box'), btn = $('teacher-btn');
@@ -182,6 +195,7 @@
               <div class="cd-label" id="tp-label"></div>
               <div class="cd-main"><div class="cd-code" id="tp-code"></div><div class="cd-qr" id="tp-qr"></div></div>
               <div class="cd-url" id="tp-url"></div><div class="cd-next" id="tp-next"></div>
+              <div class="cd-clock" id="tp-clock" aria-live="off"></div>
             </div>
             <div class="tp-exam" id="tp-exam"></div>
             <p class="login-msg" id="tp-msg" aria-live="polite"></p>
@@ -225,6 +239,7 @@
         teacherCall({ action: 'code', session }).then(j => {
             if (!j.ok) { $('tp-msg').textContent = j.error; return; }
             const skew = j.now - Date.now();
+            clockSkew = skew; clearInterval(clockTimer); clockTick(); clockTimer = setInterval(clockTick, 1000);
             const base = location.origin + location.pathname.replace(/[^/]*$/, '');
             const url = session === 'EXAM' ? `${base}exam.html` : `${base}?att=${j.code}#attendance`;
             $('tp-display').hidden = false;
@@ -259,6 +274,7 @@
         if (!j.attendance && !j.exam) return;
         if (typeof j.exam === 'boolean') { status(); return; }
         const ex = j.exam, box = $('tp-exam');
+        examInfo = ex; clockTick();
         box.innerHTML = `<p><strong class="${ex.open ? 'ok' : 'err'}">${ex.open ? TXT.examOpen : TXT.examClosed}</strong> · ${TXT.counts(ex.started, ex.submitted)}</p>
             <div class="tp-row">
               <label for="tp-close">${TXT.closeAt}</label> <input id="tp-close" type="time" value="${ex.closeAt ? new Date(ex.closeAt).toTimeString().slice(0, 5) : ''}">
