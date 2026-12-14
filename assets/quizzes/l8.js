@@ -451,10 +451,10 @@ window.MFM_DATA.quizzes['l8'] = {
                     "Oral, with one question on each of the eight lectures",
                     "Written, 120 minutes, open book; 40 multiple-choice questions on the lectures only",
                     "90 minutes, with notes; 3 problems with calculations and 20 multiple-choice questions",
-                    "90 minutes, no materials; 30 multiple-choice questions: 15 on Lectures 1–8, 8 and 7 on the two seminars"
+                    "90 minutes, no materials; 30 multiple-choice questions on the lectures and the seminars"
                 ],
-                correctExplanation: "The exam lasts 90 minutes, with no books, notes or other materials, and has 30 multiple-choice questions, one point each: 15 on Lectures 1–8, 8 on the seminar of Prof. Tudose and 7 on the seminar of Prof. Hakiri.",
-                incorrectExplanation: "The exam has 30 multiple-choice questions in 90 minutes, with no materials: 15 on Lectures 1–8, 8 on the seminar of Prof. Tudose and 7 on the seminar of Prof. Hakiri. No calculation is required."
+                correctExplanation: "The exam lasts 90 minutes, with no books, notes or other materials, and has 30 multiple-choice questions, one point each, on the lectures and the seminars.",
+                incorrectExplanation: "The exam has 30 multiple-choice questions in 90 minutes, with no materials, on the lectures and the seminars. No calculation is required."
             }
         },
         {

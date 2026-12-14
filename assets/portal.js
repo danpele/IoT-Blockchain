@@ -19,7 +19,7 @@
             title: 'Online Exam',
             intro: 'Attendance: scan the QR code shown on the screen with your phone and sign in with your ASE Google account (@stud.ase.ro). Your attendance is then recorded.',
             scan: 'Scan the QR code shown on the screen to record your attendance.', signinQr: 'Sign in with your ASE account to record your attendance.',
-            examLink: 'Open the exam page', examNote: 'Final exam: Tuesday 15 December 2026, 17:30, room 4102, on the exam page of this website (ASE Google account).',
+            examLink: 'Open the exam page', examNote: 'Final exam: Tuesday 15 December 2026, 17:30, on the exam page of this website (ASE Google account).',
             signin: 'Sign in with your ASE account to continue.', signedAs: 'Signed in as', logout: 'Sign out',
             wrongDomain: 'Please use your ASE account (@stud.ase.ro or @ase.ro).',
             code: 'Code shown on the screen', send: 'Record my attendance', sending: 'Sending…',
