@@ -17,6 +17,12 @@
         badCode: 'This code is not valid now. Check it on the screen (it changes every 5 minutes) and try again.',
         expired: 'Your sign-in has expired. Sign out and sign in again.', net: 'No connection to the server. Try again.',
         disabled: 'The online exam is not configured yet.',
+        orEmail: 'No Google account for the e-mail address on the class list (for example a Yahoo address)? Get a sign-in code by e-mail:',
+        emailLbl: 'E-mail address on the class list', sendCode: 'Send me a code', codeSent: 'A 6-digit code was sent to this address (check also the spam folder). It is valid for 10 minutes.',
+        mailCodeLbl: 'Code from the e-mail', verify: 'Sign in',
+        notListed: 'This address is not on the class list. Use your @stud.ase.ro account, or the address you gave the faculty.',
+        waitCode: 'A code was sent less than a minute ago. Wait a moment, then try again.', manyCodes: 'Too many codes were requested for this address. Try again in an hour, or use your @stud.ase.ro account.',
+        badMailCode: 'This code is not right. Check the e-mail and try again.', noMailCode: 'This code has expired or was used too many times. Ask for a new one.',
         left: 'Time left', answered: (a, n) => `Answered ${a} / ${n}`,
         saved: t => `Saved ${t}`, saving: 'Saving…', unsaved: 'Not saved yet: retrying…',
         submit: 'Submit the exam', confirmQ: (a, n) => `You answered ${a} of ${n} questions. After submitting you cannot change your answers.`,
@@ -42,7 +48,33 @@
         if (!P.ENABLED) { box.innerHTML = `<p>${T.disabled}</p>`; return; }
         const u = P.user('cred');
         if (!u) {
-            box.innerHTML = `<p>${T.signin}</p><div class="g-btn"></div><p class="login-msg" aria-live="polite">${msg || ''}</p>`;
+            box.innerHTML = `<p>${T.signin}</p><div class="g-btn"></div><p class="login-msg" aria-live="polite">${msg || ''}</p>
+              <p>${T.orEmail}</p>
+              <form class="att-form" id="em-form" autocomplete="off">
+                <label for="em-addr">${T.emailLbl}</label>
+                <input id="em-addr" type="email" maxlength="120" spellcheck="false" required>
+                <button class="btn btn-outline" type="submit" id="em-send">${T.sendCode}</button>
+                <div id="em-step2" hidden>
+                  <label for="em-code">${T.mailCodeLbl}</label>
+                  <input id="em-code" class="code-input" inputmode="numeric" maxlength="6" spellcheck="false">
+                  <button class="btn btn-primary" type="button" id="em-verify">${T.verify}</button>
+                </div>
+              </form>
+              <p class="att-msg" id="em-msg" aria-live="polite"></p>`;
+            const em = () => $('em-addr').value.trim().toLowerCase(), emMsg = (t, err) => { const m = $('em-msg'); m.className = 'att-msg' + (err ? ' err' : ''); m.textContent = t; };
+            $('em-form').onsubmit = ev => {
+                ev.preventDefault();
+                P.api({ action: 'email_code', email: em() }).then(j => {
+                    if (j.ok) { $('em-step2').hidden = false; emMsg(T.codeSent); $('em-code').focus(); return; }
+                    emMsg(j.error === 'notlisted' ? T.notListed : j.error === 'wait' ? T.waitCode : j.error === 'many' ? T.manyCodes : T.net, true);
+                }).catch(() => emMsg(T.net, true));
+            };
+            $('em-verify').onclick = () => {
+                P.api({ action: 'email_verify', email: em(), code: $('em-code').value.trim() }).then(j => {
+                    if (j.ok && j.credential) { P.store.set('cred', j.credential); tryStart(''); return; }
+                    emMsg(j.error === 'badcode' ? T.badMailCode : j.error === 'nocode' ? T.noMailCode : j.error === 'notlisted' ? T.notListed : T.net, true);
+                }).catch(() => emMsg(T.net, true));
+            };
             P.signInButton(box.querySelector('.g-btn'), cred => {
                 const p = P.decodeJwt(cred);
                 if (!p) { box.querySelector('.login-msg').textContent = T.wrongDomain; return; }
