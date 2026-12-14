@@ -198,7 +198,7 @@
                 '30 multiple-choice questions, one point each, on the lectures and the seminars. The score is the share of correct answers, out of 100.',
                 'Each student gets a different set of questions on the screen, drawn from larger question banks, in a different order. Some questions ask you to read a chart or a table. No calculations; a wrong answer costs nothing.',
                 'No books, notes or other materials. Answers are saved as you go; if the page closes, sign in again to continue.',
-                `Practice exam (Lectures 1–8, 38 questions): ${A('questions (PDF)', PDFV('EN/Exam/practice_exam.pdf'))}`
+                'To prepare: the practice quizzes of the lectures, which have the same format as the exam.'
             ] },
             { h: 'Final grade', p: [
                 'The weight of the exam in the final grade is announced in class.'
