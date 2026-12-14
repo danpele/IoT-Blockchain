@@ -62,7 +62,7 @@
                 colQ: 'Q', colQuestion: 'Question', colCorrect: 'Correct answer', colYours: 'Your answer', colResult: 'Result',
                 overview: 'Course Overview',
                 objectives: 'Learning Outcomes',
-                heroTag: 'The lectures of Prof. Daniel Traian Pele treat blockchains and crypto markets as data: returns, volatility and tail risk, crypto indices, stablecoin depegs, networks and machine-learning forecasts, with a Colab notebook for each lecture. The seminars of Prof. Akram Hakiri and Prof. Dan Ștefan Tudose cover the Internet of Things (IoT) and its link to blockchain.',
+                heroTag: 'The lectures of Prof. Daniel Traian Pele treat blockchains and crypto markets as data: returns, volatility and tail risk, crypto indices, stablecoin depegs, networks and machine-learning forecasts, with a Colab notebook for each lecture. The seminars are taught by Prof. Akram Hakiri and Prof. Dan Ștefan Tudose; the seminar of Prof. Tudose covers sensors and the Internet of Things (IoT), data and trust, and business cases built on an IoT prototype.',
                 heroCta1: 'Lectures',
                 heroCta2: 'Seminars',
                 chapters: 'Lectures (Prof. Daniel Traian Pele)',
