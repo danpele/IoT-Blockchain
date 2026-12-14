@@ -194,7 +194,7 @@
 
         assessment: { en: [
             { h: 'Final exam', p: [
-                'Tuesday 15 December 2026, 17:30, 90 minutes, on this site: sign in with your ASE Google account, type your family name and first name and the exam code shown on the screen.',
+                'Tuesday 15 December 2026, 17:30, 90 minutes, on this site: sign in with your ASE Google account (or with the e-mail address on the class list), type your family name and first name and the exam code shown on the screen.',
                 '30 multiple-choice questions, one point each, on the lectures and the seminars. The score is the share of correct answers, out of 100.',
                 'Each student gets a different set of questions on the screen, drawn from larger question banks, in a different order. Some questions ask you to read a chart or a table. No calculations; a wrong answer costs nothing.',
                 'No books, notes or other materials. Answers are saved as you go; if the page closes, sign in again to continue.',
