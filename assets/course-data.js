@@ -104,7 +104,7 @@
                 { h: 'Programme', p: ['Master in Digital Business and Innovation (MDBI), year II, 2026–2027', 'Faculty of Business Administration in Foreign Languages (FABIZ), Bucharest University of Economic Studies (ASE)', 'Taught in English'] },
                 { h: 'Lectures', p: ['Prof. Daniel Traian Pele, 8 lectures, 17:30–20:40', 'Friday 20 November 2026, room 4102', 'Monday 23 – Friday 27 November 2026, room 4108', 'Wednesday 2 December 2026, room 4103 (Lectures 7 and 8)'] },
                 { h: 'Seminars', p: ['3–5 December 2026: Prof. Akram Hakiri, Université Toulouse III – Paul Sabatier', '7–10 December 2026: Prof. Dan Ștefan Tudose, University Politehnica of Bucharest'] },
-                { h: 'Exam', p: ['Tuesday 15 December 2026, 17:30, 90 minutes', '30 multiple-choice questions on the lectures and the seminars, answered on this website'] },
+                { h: 'Exam', p: ['Tuesday 15 December 2026, 18:00, 90 minutes', '30 multiple-choice questions on the lectures and the seminars, answered on this website'] },
                 { h: 'Tools', p: ['Google Colab notebooks in Python, run in the browser', 'Sign-in with the ASE Google account for the online exam'] }
             ]
         },
@@ -194,7 +194,7 @@
 
         assessment: { en: [
             { h: 'Final exam', p: [
-                'Tuesday 15 December 2026, 17:30, 90 minutes, on this site: sign in with your ASE Google account (or with the e-mail address on the class list), type your family name and first name and the exam code shown on the screen.',
+                'Tuesday 15 December 2026, 18:00, 90 minutes, on this site: sign in with your ASE Google account (or with the e-mail address on the class list), type your family name and first name and the exam code shown on the screen.',
                 '30 multiple-choice questions, one point each, on the lectures and the seminars. The score is the share of correct answers, out of 100.',
                 'Each student gets a different set of questions on the screen, drawn from larger question banks, in a different order. Some questions ask you to read a chart or a table. No calculations; a wrong answer costs nothing.',
                 'No books, notes or other materials. Answers are saved as you go; if the page closes, sign in again to continue.',
