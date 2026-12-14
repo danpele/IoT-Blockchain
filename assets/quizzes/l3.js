@@ -10,7 +10,7 @@ window.MFM_DATA.quizzes['l3'] = {
         {
             correct: 0,
             en: {
-                title: "What an index must do",
+                title: "Requirements for a market index",
                 text: "A fund manager wants a crypto benchmark that a fund can actually replicate at low cost. Which property does the requirement 'investible' refer to?",
                 options: [
                     "Few, liquid constituents that a fund can buy and hold",
@@ -70,7 +70,7 @@ window.MFM_DATA.quizzes['l3'] = {
         {
             correct: 0,
             en: {
-                title: "Why the divisor changes",
+                title: "Adjustment of the index divisor",
                 text: "On a rebalancing day a coin enters the index. Why is the divisor recomputed?",
                 options: [
                     "So that the index level does not jump because of the change of basket",
@@ -130,7 +130,7 @@ window.MFM_DATA.quizzes['l3'] = {
         {
             correct: 0,
             en: {
-                title: "A flat AIC curve",
+                title: "Flat AIC curve",
                 text: "The AIC falls by 284 points from $k = 1$ to $k = 2$ but only by 0.3 points from $k = 3$ to $k = 4$. What follows?",
                 options: [
                     "The second coin matters a lot; the choice between 3 and 4 coins is fragile",

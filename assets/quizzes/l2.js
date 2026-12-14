@@ -25,7 +25,7 @@ window.MFM_DATA.quizzes['l2'] = {
         {
             correct: 3,
             en: {
-                title: "Which calendar for annualising",
+                title: "Calendar for annualisation",
                 text: "A treasurer annualises the volatility of Bitcoin and of the S&P 500 (Standard & Poor's 500) with $\\sqrt{252}$ for both, so that the two are 'comparable'. What is the effect?",
                 options: [
                     "None: the number of days cancels out when comparing two assets",
@@ -85,7 +85,7 @@ window.MFM_DATA.quizzes['l2'] = {
         {
             correct: 3,
             en: {
-                title: "What drives the Jarque--Bera statistic",
+                title: "Components of the Jarque--Bera statistic",
                 text: "Bitcoin, 2018--2026: $n = 3\\,183$, skewness $\\hat S = -0.945$, excess kurtosis $\\hat K = 14.825$. The Jarque--Bera statistic $\\mathrm{JB} = \\frac{n}{6}(\\hat S^2 + \\hat K^2/4) = 530.5 \\times (0.893 + 54.945) \\approx 29\\,620$. Which part of the departure from normality dominates?",
                 options: [
                     "The skewness, because it is negative",
@@ -145,7 +145,7 @@ window.MFM_DATA.quizzes['l2'] = {
         {
             correct: 3,
             en: {
-                title: "How rare is a 4-sigma day?",
+                title: "Frequency of 4-sigma days",
                 text: "Under the Normal distribution $P(|z| > 4) = 0.0063\\%$, so in 3 183 days we would expect about 0.2 days beyond 4 standard deviations. Bitcoin, 2018--2026, had 17 such days. What does this mean for a risk model?",
                 options: [
                     "17 days is within sampling error of 0.2, so the Normal model is adequate",
@@ -190,7 +190,7 @@ window.MFM_DATA.quizzes['l2'] = {
         {
             correct: 1,
             en: {
-                title: "Two autocorrelation functions",
+                title: "Autocorrelation of returns and squared returns",
                 text: "Why does one look at the autocorrelation function (ACF) of squared returns $r_t^2$, in addition to that of returns $r_t$?",
                 options: [
                     "Squaring removes the sign and the outliers, so the ACF becomes more precise",
@@ -385,7 +385,7 @@ window.MFM_DATA.quizzes['l2'] = {
         {
             correct: 0,
             en: {
-                title: "Why 'log-periodic'",
+                title: "Log-periodic oscillations in the LPPL model",
                 text: "In the LPPL (log-periodic power law) model, the peaks of the cosine come at times $t_k$ with $(t_c - t_{k+1})/(t_c - t_k) = e^{-2\\pi/\\omega}$. What does this imply for the oscillations?",
                 options: [
                     "Gaps between peaks shrink geometrically towards $t_c$",
@@ -400,7 +400,7 @@ window.MFM_DATA.quizzes['l2'] = {
         {
             correct: 1,
             en: {
-                title: "A good LPPL fit",
+                title: "Goodness of fit of the LPPL model",
                 text: "An LPPL (log-periodic power law) fit on Bitcoin's daily log close, 1 January -- 1 December 2017, gives $R^2 = 0.98$ and $\\hat t_c$ = 25 December 2017; the actual peak came on 16 December 2017. What does the high $R^2$ not tell you?",
                 options: [
                     "That the model describes the 2017 price path closely in sample",

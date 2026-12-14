@@ -11,7 +11,7 @@ window.MFM_DATA.quizzes['l5'] = {
         {
             correct: 2,
             en: {
-                title: "What a daily VaR misses",
+                title: "Limitations of a daily VaR",
                 text: "A depeg can be described by its magnitude, its duration and the probability that an episode starts. What does a daily VaR 1% of stablecoin returns tell us about these three?",
                 options: [
                     "All three, since it is a complete risk measure",
@@ -101,7 +101,7 @@ window.MFM_DATA.quizzes['l5'] = {
         {
             correct: 0,
             en: {
-                title: "Which risk can be monitored",
+                title: "Monitorable risks",
                 text: "Why does the lecture focus on endogenous rather than exogenous depeg risk?",
                 options: [
                     "Liquidity and order flow show on chain before the price moves",
@@ -236,7 +236,7 @@ window.MFM_DATA.quizzes['l5'] = {
         {
             correct: 3,
             en: {
-                title: "Why DAI followed USDC",
+                title: "Contagion from USDC to DAI",
                 text: "On 11 March 2023, DAI reached $-955$ bp in the same hour as USDC ($-1\\,036$ bp), while USDT rose above 1 USD. Why did DAI fall?",
                 options: [
                     "DAI is issued by Circle, like USDC",
@@ -431,7 +431,7 @@ window.MFM_DATA.quizzes['l5'] = {
         {
             correct: 0,
             en: {
-                title: "A rule chosen with hindsight",
+                title: "Rule selection with hindsight",
                 text: "On the test set, the rule $|d_t| \\ge 11$ bp would have detected 4 of 5 events (utility 0.42), with 3.2 false alerts a month. Why does this not show it matches the paper's model?",
                 options: [
                     "Its threshold was picked on the test data; 5 events are too few",
@@ -446,7 +446,7 @@ window.MFM_DATA.quizzes['l5'] = {
         {
             correct: 3,
             en: {
-                title: "A 10 bp rule in October 2026",
+                title: "10 bp rule in October 2026",
                 text: "USDC priced in USDT in October 2026: mean 7.5 bp, maximum 14.7 bp; 206 of 552 hours above 10 bp, none above 15 bp. What would a simple rule at 10 bp have done?",
                 options: [
                     "Stayed silent, since no breach occurred",

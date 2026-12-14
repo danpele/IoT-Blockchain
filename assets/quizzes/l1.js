@@ -10,7 +10,7 @@ window.MFM_DATA.quizzes['l1'] = {
         {
             correct: 2,
             en: {
-                title: "Why old records are tamper-evident",
+                title: "Tamper evidence of old records",
                 text: "On a public blockchain, why is it easy to detect that someone has changed an old transaction?",
                 options: [
                     "Every transaction is encrypted, so a changed record can no longer be decrypted",
@@ -25,7 +25,7 @@ window.MFM_DATA.quizzes['l1'] = {
         {
             correct: 0,
             en: {
-                title: "What a block time measures",
+                title: "Definition of block time",
                 text: "An analyst uses the block timestamp of a Bitcoin transfer as the date of a sale. What does the block time actually record?",
                 options: [
                     "When the transfer was recorded on chain, not when the exchange took place",
@@ -85,7 +85,7 @@ window.MFM_DATA.quizzes['l1'] = {
         {
             correct: 0,
             en: {
-                title: "On-chain or off-chain?",
+                title: "On-chain and off-chain data",
                 text: "Which of the following can an analyst read directly from a public blockchain such as Bitcoin or Ethereum?",
                 options: [
                     "The fee paid in each on-chain transfer",
@@ -175,7 +175,7 @@ window.MFM_DATA.quizzes['l1'] = {
         {
             correct: 0,
             en: {
-                title: "What CRIX is",
+                title: "Definition of CRIX",
                 text: "How is CRIX (CRypto IndeX, Trimborn and Härdle, 2018) built?",
                 options: [
                     "Value-weighted, largest coins, number of coins set by a statistical rule",
@@ -220,7 +220,7 @@ window.MFM_DATA.quizzes['l1'] = {
         {
             correct: 1,
             en: {
-                title: "Two stablecoin issuers",
+                title: "Market share of the two largest stablecoin issuers",
                 text: "On 18 September 2026 the total stablecoin supply was 303 billion USD (DefiLlama): Tether (USDT) 183 billion and USD Coin (USDC) 74 billion. What share do these two issuers hold together?",
                 options: [
                     "About 61%",
@@ -265,7 +265,7 @@ window.MFM_DATA.quizzes['l1'] = {
         {
             correct: 2,
             en: {
-                title: "What a spot ETF holds",
+                title: "Holdings of a spot ETF",
                 text: "On 10 January 2024 the US Securities and Exchange Commission approved 11 spot Bitcoin exchange-traded funds (ETFs). What makes an ETF a spot ETF?",
                 options: [
                     "It holds Bitcoin futures contracts that are rolled every month",
@@ -415,7 +415,7 @@ window.MFM_DATA.quizzes['l1'] = {
         {
             correct: 2,
             en: {
-                title: "Why the trend and the CAGR differ",
+                title: "Trend growth and CAGR",
                 text: "For Bitcoin transactions per day the two-date CAGR (compound annual growth rate) is 17.2% a year, while the log-linear trend over all months gives 10.9% a year. Why do they differ?",
                 options: [
                     "The CAGR is in USD and the trend is in transactions",

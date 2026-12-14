@@ -205,7 +205,7 @@ window.MFM_DATA.quizzes['l4'] = {
         {
             correct: 2,
             en: {
-                title: "A large p-value",
+                title: "Interpretation of a large p-value",
                 text: "Bitcoin: $Q(10)$ of $r_t^2$ is 97.6; after GARCH(1,1)-t, $Q(10)$ of $\\hat z_t^2$ is 5.5 ($\\chi^2_{10}$ p-value 0.855). What may we conclude?",
                 options: [
                     "The test proves that the model is correct for Bitcoin at lags 1 to 10",
@@ -220,7 +220,7 @@ window.MFM_DATA.quizzes['l4'] = {
         {
             correct: 1,
             en: {
-                title: "Why the chi-square reference fails",
+                title: "Failure of the chi-square reference distribution",
                 text: "For Bitcoin's $\\hat z_t^2$, the $\\chi^2_{10}$ p-value of $Q(10)$ is 0.855, but a permutation p-value (999 reshuffles) is 0.232. Why can the two differ so much?",
                 options: [
                     "The permutation test uses a different number of lags than Ljung-Box",
@@ -445,7 +445,7 @@ window.MFM_DATA.quizzes['l4'] = {
         {
             correct: 3,
             en: {
-                title: "Five weeks without a hit",
+                title: "Absence of VaR exceedances over five weeks",
                 text: "From 19 September to 23 October 2026 (35 days), none of the four Bitcoin VaR 1% methods had a hit. A correct model gives zero hits with probability $0.99^{35} = 0.703$. What may we conclude?",
                 options: [
                     "All four methods are now validated by five weeks without a hit",

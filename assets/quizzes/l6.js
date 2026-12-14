@@ -11,7 +11,7 @@ window.MFM_DATA.quizzes['l6'] = {
         {
             correct: 2,
             en: {
-                title: "What the DPI is",
+                title: "Definition of the DPI",
                 text: "On 12 March 2023 the De-pegging Pressure Index (DPI), estimated on the 90 days to 11 March, was 0.52. Which reading is right?",
                 options: [
                     "A 52% probability of a depeg within the next 24 hours",
@@ -41,7 +41,7 @@ window.MFM_DATA.quizzes['l6'] = {
         {
             correct: 3,
             en: {
-                title: "Why adjust for the reference",
+                title: "Adjustment for the reference asset",
                 text: "Why must the dollar price of a euro or gold token be divided by the dollar value of its reference asset before measuring a depeg?",
                 options: [
                     "Because euro and gold tokens are always more volatile than dollar ones",
@@ -56,7 +56,7 @@ window.MFM_DATA.quizzes['l6'] = {
         {
             correct: 1,
             en: {
-                title: "Two tiers of peg quality",
+                title: "Tiers of peg quality",
                 text: "Median absolute deviation $|d|$, January 2020 to May 2026 (EOD Historical Data): USDC 1.3 bp, USDT 3.6 bp, GUSD 17.7 bp, EURS 50.9 bp, sUSD 56.3 bp. What pattern do these numbers show?",
                 options: [
                     "All stablecoins hold their pegs about equally well, within a few bp",
@@ -71,7 +71,7 @@ window.MFM_DATA.quizzes['l6'] = {
         {
             correct: 1,
             en: {
-                title: "Does the data source matter?",
+                title: "Sensitivity to the data source",
                 text: "Median $|d|$ of USDC is 1.3 bp from EOD Historical Data (EODHD) and 4.11 bp in the working paper of Fan et al. (2026) (CoinGecko); the share of days at least 100 bp below the peg is 0.09% for USDT in both. What follows?",
                 options: [
                     "One of the two data sources must be wrong",
@@ -86,7 +86,7 @@ window.MFM_DATA.quizzes['l6'] = {
         {
             correct: 3,
             en: {
-                title: "A persistent depeg",
+                title: "Persistent depeg",
                 text: "sUSD (Synthetix, crypto-collateralised) was below 0.99 USD on 607 of 661 days since January 2025 and at 0.09 USD on 23 October 2026. Why did arbitrage not close the gap, as after the Silicon Valley Bank (SVB) failure?",
                 options: [
                     "Arbitrageurs did not notice the low price in time",
@@ -116,7 +116,7 @@ window.MFM_DATA.quizzes['l6'] = {
         {
             correct: 2,
             en: {
-                title: "A non-unique quantile",
+                title: "Non-uniqueness of a quantile",
                 text: "Twenty daily deviations, $\\tau = 0.05$: the total check loss equals 116.55 for every $q$ between $-120$ bp and $-35$ bp, the smallest and second-smallest observations. What does this mean?",
                 options: [
                     "The data contain a recording error",
@@ -386,7 +386,7 @@ window.MFM_DATA.quizzes['l6'] = {
         {
             correct: 0,
             en: {
-                title: "Is the DPI a proxy for simple stress?",
+                title: "DPI and simple stress indicators",
                 text: "Spearman correlation of the DPI (90-day means) with the median $|d|$ across coins is $-0.10$, and with the VIX (CBOE volatility index) $-0.16$. What does this show?",
                 options: [
                     "The DPI proxies neither; it measures something else",

@@ -100,7 +100,7 @@ window.MFM_DATA.quizzes['l7'] = {
         {
             correct: 2,
             en: {
-                title: "A rising absorption ratio",
+                title: "Increase of the absorption ratio",
                 text: "The absorption ratio (AR) of a group of coins rises from 0.45 to 0.85. What happens to the benefit of holding ten coins instead of one?",
                 options: [
                     "It grows, because the portfolio now explains a larger share of the total variance",
@@ -205,7 +205,7 @@ window.MFM_DATA.quizzes['l7'] = {
         {
             correct: 1,
             en: {
-                title: "What NET does not show",
+                title: "Limitations of the NET measure",
                 text: "In the 8-coin spillover table, $\\mathrm{NET}_{DOGE} = -18.6$. Which claim does this number NOT support?",
                 options: [
                     "DOGE transmits less forecast-error variance to the others than it receives",
@@ -265,7 +265,7 @@ window.MFM_DATA.quizzes['l7'] = {
         {
             correct: 3,
             en: {
-                title: "Why BTC sits near the S&P 500",
+                title: "Bitcoin and the S&P 500 on the asset map",
                 text: "On the asset map, Bitcoin (annualised volatility 57%, Hill tail index 3.56) sits next to the S&P 500 (volatility 16%, tail index 3.44). How can that be?",
                 options: [
                     "The return series were rescaled to equal volatility before computing the features",
@@ -280,7 +280,7 @@ window.MFM_DATA.quizzes['l7'] = {
         {
             correct: 1,
             en: {
-                title: "What separates cryptos",
+                title: "Factors that separate cryptocurrencies from other assets",
                 text: "Pele et al. (2023) study 906 assets (234 cryptos), January 2014 to November 2020, with factor analysis of 24 indicators: a tail factor (76% of variance), a memory factor (6%) and a moment factor (6%). Which factor separates cryptos from other assets?",
                 options: [
                     "The memory factor, since cryptos have the largest Hurst exponents of all classes",
@@ -445,7 +445,7 @@ window.MFM_DATA.quizzes['l7'] = {
         {
             correct: 3,
             en: {
-                title: "Does sentiment add value?",
+                title: "Contribution of sentiment",
                 text: "In the BitMood volume forecasts every model uses sentiment features, and Shapley additive explanations (SHAP) show that lagged volume and negative sentiment dominate. What is missing before claiming that sentiment improves volume forecasts?",
                 options: [
                     "Nothing: the large SHAP values of negative sentiment are the required evidence",

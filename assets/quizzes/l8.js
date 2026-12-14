@@ -205,7 +205,7 @@ window.MFM_DATA.quizzes['l8'] = {
         {
             correct: 3,
             en: {
-                title: "What SHAP shows",
+                title: "Interpretation of SHAP values",
                 text: "In the Bitcoin direction model, the largest SHAP contributions come from today's return and 5-day volatility, and the day of the week ranks fourth. The model has no reliable out-of-sample skill. What can be concluded about the day of the week?",
                 options: [
                     "Bitcoin returns depend on the day of the week, as the SHAP rank shows",
@@ -385,7 +385,7 @@ window.MFM_DATA.quizzes['l8'] = {
         {
             correct: 3,
             en: {
-                title: "Why the two criteria disagree",
+                title: "Disagreement of the two criteria",
                 text: "Two VaR models have the same 1% breach rate over a test period. Why can their mean quantile scores still differ a lot?",
                 options: [
                     "Because the quantile score ignores breaches and counts only calm days",
