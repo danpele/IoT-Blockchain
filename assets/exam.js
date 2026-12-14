@@ -8,8 +8,8 @@
     const P = window.BA_PORTAL;
     const $ = id => document.getElementById(id);
     const T = {
-        signin: 'Sign in with your ASE Google account (@stud.ase.ro) to start or resume the exam. You will then type your family name and first name.',
-        wrongDomain: 'Please sign in with your ASE account (@stud.ase.ro or @ase.ro).',
+        signin: 'Sign in with your ASE Google account (@stud.ase.ro), or with the Google account of the personal e-mail address you gave the faculty, to start or resume the exam. You will then type your family name and first name.',
+        wrongDomain: 'This account is not admitted to the exam. Please sign in with your ASE account (@stud.ase.ro), or with the Google account of the e-mail address on the class list.',
         signedAs: 'Signed in as', logout: 'Sign out',
         nameLbl: 'Family name and first name', badName: 'Type your family name and your first name, as in the student register.',
         codeLbl: 'Exam code shown on the screen', start: 'Start the exam', starting: 'Starting…',
@@ -45,7 +45,7 @@
             box.innerHTML = `<p>${T.signin}</p><div class="g-btn"></div><p class="login-msg" aria-live="polite">${msg || ''}</p>`;
             P.signInButton(box.querySelector('.g-btn'), cred => {
                 const p = P.decodeJwt(cred);
-                if (!p || !P.ALLOWED.includes(String(p.email).split('@')[1])) { box.querySelector('.login-msg').textContent = T.wrongDomain; return; }
+                if (!p) { box.querySelector('.login-msg').textContent = T.wrongDomain; return; }
                 P.store.set('cred', cred);
                 tryStart('');
             });
