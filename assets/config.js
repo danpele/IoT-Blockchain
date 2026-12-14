@@ -11,6 +11,6 @@
 // ============================================================
 window.BA_CONFIG = {
     GOOGLE_CLIENT_ID: '1095360272769-rhjjncfor0gumhev6a0l6tnnrnmdrnna.apps.googleusercontent.com',
-    BACKEND_URL: 'YOUR_BACKEND_URL',
+    BACKEND_URL: 'https://script.google.com/macros/s/AKfycbyYVpm4s0nS-HAP2Cw7mkU6cdMeSmeC73RmP6vy8sB_wVbhyaqJ989J3TzsDQdGfVa8jQ/exec',
     INSTRUCTORS: ['danpele@ase.ro']
 };
