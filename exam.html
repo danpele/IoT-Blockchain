@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IoT &amp; Blockchain - Final Exam</title>
+    <meta name="robots" content="noindex">
+    <link rel="icon" href="logos/ida_square.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/site.css?v=20261214a">
+    <link rel="stylesheet" href="assets/ba.css?v=20261214a">
+    <script>window.MFM_LANG = 'en';</script>
+    <script src="assets/config.js?v=20261214a"></script>
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+    <script src="assets/portal.js?v=20261214a"></script>
+    <script src="assets/exam.js?v=20261214a"></script>
+</head>
+<body class="exam-page">
+
+    <header>
+        <div class="header-inner">
+            <img class="header-logo" src="logos/ase_logo.png" alt="ASE">
+            <div class="header-title">
+                <h1>IoT &amp; Blockchain</h1>
+                <p>Final exam · Tuesday 15 December 2026, 17:30, room 4102</p>
+            </div>
+            <img class="header-logo" src="logos/ida_logo.png" alt="IDA">
+        </div>
+    </header>
+
+    <main class="exam-main">
+        <section class="exam-rules">
+            <h2>Instructions</h2>
+            <ul>
+                <li>90 minutes from the moment you start. The timer is shown at the top of the page; at zero your answers are submitted automatically.</li>
+                <li>30 multiple-choice questions, one correct answer each, one point each; a wrong answer costs nothing. 15 questions are on Lectures 1–8, 8 on the seminar of Prof. Dan Ștefan Tudose and 7 on the seminar of Prof. Akram Hakiri, mixed together. Some questions ask you to read a chart or a table. Where a question names a model, a test or an index, its formula or definition is given under the question.</li>
+                <li>All questions are on one page. Until you submit, you can return to any question and change your answer; the numbered buttons at the top take you to a question and show which ones are answered.</li>
+                <li>Your answers are saved on the server as you work. If the page closes, sign in again: the exam resumes where you left it, with the same deadline.</li>
+                <li>No books, notes or other materials. No AI tools, no messaging, no other pages; leaving this page is recorded.</li>
+                <li>Your score is the share of correct answers, out of 100. What the sign-in records: <a href="privacy.html">privacy notice</a>.</li>
+            </ul>
+        </section>
+
+        <section class="quiz-login" id="exam-gate"></section>
+        <section id="exam-review" hidden></section>
+
+        <section id="exam-paper" hidden>
+            <div class="ex-bar">
+                <span id="ex-who"></span>
+                <span id="ex-progress"></span>
+                <span id="ex-save" class="ex-save"></span>
+                <strong id="ex-timer" class="ex-timer"></strong>
+                <div id="ex-nav" class="ex-nav" role="navigation" aria-label="Go to question"></div>
+            </div>
+            <div id="ex-body"></div>
+        </section>
+    </main>
+
+    <div class="ex-dialog" id="ex-dialog" hidden role="dialog" aria-modal="true" aria-labelledby="ex-dialog-text">
+        <div class="ex-dialog-box">
+            <p id="ex-dialog-text"></p>
+            <div class="ex-dialog-btns">
+                <button class="btn btn-outline" id="ex-no" type="button"></button>
+                <button class="btn btn-primary" id="ex-yes" type="button"></button>
+            </div>
+        </div>
+    </div>
+
+    <noscript><p style="text-align:center;padding:1rem">This page needs JavaScript.</p></noscript>
+</body>
+</html>

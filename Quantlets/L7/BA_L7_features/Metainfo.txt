@@ -1,0 +1,15 @@
+Name of QuantLet: 'BA_L7_features'
+
+Published in: 'IoT & Blockchain (MDBI, FABIZ, ASE)'
+
+Description: 'Annualised volatility against the Hill tail index (top 5% of absolute daily log returns) of 19 cryptocurrencies and 14 traditional assets (equities, Treasuries, gold, silver, oil, FX), 2021 - October 2026 (EODHD): volatility separates the groups, the tails overlap.'
+
+Keywords: 'volatility, Hill estimator, tail index, heavy tails, asset classes, cryptocurrency, stylised facts'
+
+Author: 'Daniel Traian Pele'
+
+Submitted: 'Sunday, 1 November 2026'
+
+Datafile: 'EODHD daily prices in the course repository (data/market)'
+
+Output: 'ba_l7_features.pdf'

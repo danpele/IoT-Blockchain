@@ -1,0 +1,15 @@
+Name of QuantLet: 'BA_L5_svb'
+
+Published in: 'IoT & Blockchain (MDBI, FABIZ, ASE)'
+
+Description: 'Hourly deviations from the 1 USD peg of USDC, DAI and USDT, and of USDC priced in USDT, from 8 to 17 March 2023, around the failure of Silicon Valley Bank (SVB) and the backstop of 12 March. Data: EODHD hourly aggregated prices.'
+
+Keywords: 'stablecoins, depeg, Silicon Valley Bank, USDC, DAI, contagion, hourly data, bank run'
+
+Author: 'Daniel Traian Pele'
+
+Submitted: 'Sunday, 1 November 2026'
+
+Datafile: 'EODHD hourly prices in the course repository (data/hourly)'
+
+Output: 'ba_l5_svb.pdf'

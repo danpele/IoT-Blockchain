@@ -1,0 +1,15 @@
+Name of QuantLet: 'BA_L4_ewma_weights'
+
+Published in: 'IoT & Blockchain (MDBI, FABIZ, ASE)'
+
+Description: 'Weights of the exponentially weighted moving average (EWMA, RiskMetrics) on past squared returns for decay factors 0.94 and 0.97, compared with a 30-day window of equal weights; computed from the formula, no data.'
+
+Keywords: 'EWMA, RiskMetrics, exponential smoothing, volatility estimation, decay factor, rolling window'
+
+Author: 'Daniel Traian Pele'
+
+Submitted: 'Sunday, 1 November 2026'
+
+Datafile: 'None: the weights are computed from the EWMA formula'
+
+Output: 'ba_l4_ewma_weights.pdf'

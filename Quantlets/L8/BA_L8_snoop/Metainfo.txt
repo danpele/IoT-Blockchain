@@ -1,0 +1,15 @@
+Name of QuantLet: 'BA_L8_snoop'
+
+Published in: 'IoT & Blockchain (MDBI, FABIZ, ASE)'
+
+Description: 'Data snooping with 810 moving-average and momentum rules on Bitcoin: Sharpe ratios in the selection period (2018-2022) against the evaluation period (2023 - 23 October 2026), the deflated Sharpe ratio, a permutation null of the best rule and White’s reality check with a stationary bootstrap. EODHD daily Bitcoin prices.'
+
+Keywords: 'data snooping, deflated Sharpe ratio, reality check, stationary bootstrap, technical trading rules, multiple testing, Bitcoin'
+
+Author: 'Daniel Traian Pele'
+
+Submitted: 'Sunday, 1 November 2026'
+
+Datafile: 'EODHD daily Bitcoin prices and volumes in the course repository (data/market/BTC-USD.CC.csv)'
+
+Output: 'ba_l8_snoop.pdf'

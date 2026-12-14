@@ -1,0 +1,15 @@
+Name of QuantLet: 'BA_L1_logscale'
+
+Published in: 'IoT & Blockchain (MDBI, FABIZ, ASE)'
+
+Description: 'Bitcoin market value, monthly means, November 2014 to October 2025, on a linear and on a log scale; with a worked example showing that log returns add up over time and simple returns do not.'
+
+Keywords: 'log scale, log returns, growth, Bitcoin, market value, visualisation'
+
+Author: 'Daniel Traian Pele'
+
+Submitted: 'Sunday, 1 November 2026'
+
+Datafile: 'Blockchain Research Center (BRC): daily on-chain series of eleven coins, November 2014 to 8 October 2025, in the course repository (data/onchain)'
+
+Output: 'ba_l1_logscale.pdf'

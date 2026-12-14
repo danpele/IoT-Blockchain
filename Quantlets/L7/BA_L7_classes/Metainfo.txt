@@ -1,0 +1,15 @@
+Name of QuantLet: 'BA_L7_classes'
+
+Published in: 'IoT & Blockchain (MDBI, FABIZ, ASE)'
+
+Description: 'Statistical phenotype of 33 assets (19 cryptocurrencies, 6 equities, Treasuries, gold, silver, oil, 4 FX rates): six standardised features of daily log returns 2021 - October 2026 (volatility, skewness, log kurtosis, Hill tail index, ACF of absolute returns, 1% quantile), summarised by principal components and grouped by k-means; idea of Pele et al. (2023).'
+
+Keywords: 'asset classification, principal component analysis, k-means, stylised facts, Hill estimator, cryptocurrency, alternative assets'
+
+Author: 'Daniel Traian Pele'
+
+Submitted: 'Sunday, 1 November 2026'
+
+Datafile: 'EODHD daily prices in the course repository (data/market)'
+
+Output: 'ba_l7_classes.pdf'

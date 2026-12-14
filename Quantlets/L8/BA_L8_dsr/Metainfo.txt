@@ -1,0 +1,15 @@
+Name of QuantLet: 'BA_L8_dsr'
+
+Published in: 'IoT & Blockchain (MDBI, FABIZ, ASE)'
+
+Description: 'Expected best Sharpe ratio of N trading rules with no skill (Bailey and Lopez de Prado) and the deflated Sharpe ratio of the best of 810 moving-average and momentum rules for Bitcoin, selected on 2018-2022, as functions of N. EODHD daily data.'
+
+Keywords: 'data snooping, deflated Sharpe ratio, probabilistic Sharpe ratio, multiple testing, trading rules, momentum, Bitcoin'
+
+Author: 'Daniel Traian Pele'
+
+Submitted: 'Sunday, 1 November 2026'
+
+Datafile: 'EODHD daily Bitcoin prices and volumes in the course repository (data/market/BTC-USD.CC.csv)'
+
+Output: 'ba_l8_dsr.pdf'

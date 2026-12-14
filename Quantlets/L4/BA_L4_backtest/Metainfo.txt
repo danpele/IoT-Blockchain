@@ -1,0 +1,15 @@
+Name of QuantLet: 'BA_L4_backtest'
+
+Published in: 'IoT & Blockchain (MDBI, FABIZ, ASE)'
+
+Description: 'Backtest of the one-day VaR 1% of Bitcoin from 1 January 2020 to 18 September 2026 for four rolling methods (Normal 250 days, historical simulation 500 days, EWMA, GARCH(1,1)-t): hits, Kupiec and Christoffersen likelihood-ratio tests, Basel traffic-light zone, and the violations of the GARCH-t VaR through time.'
+
+Keywords: 'backtesting, Value-at-Risk, Kupiec test, Christoffersen test, Basel traffic light, GARCH, Bitcoin'
+
+Author: 'Daniel Traian Pele'
+
+Submitted: 'Sunday, 1 November 2026'
+
+Datafile: 'EODHD daily prices in the course repository (data/market)'
+
+Output: 'ba_l4_backtest.pdf'

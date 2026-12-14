@@ -1,0 +1,15 @@
+Name of QuantLet: 'BA_L5_amm'
+
+Published in: 'IoT & Blockchain (MDBI, FABIZ, ASE)'
+
+Description: 'Marginal price and average slippage of a two-token automated market maker (AMM) pool of 10 million plus 10 million tokens: the constant-product rule xy = k against the StableSwap invariant of Curve with amplification A = 10, 100 and 2000. Analytical and numerical computation, no market data.'
+
+Keywords: 'automated market maker, AMM, constant product, StableSwap, Curve, slippage, amplification coefficient, DeFi'
+
+Author: 'Daniel Traian Pele'
+
+Submitted: 'Sunday, 1 November 2026'
+
+Datafile: 'none (analytical and numerical computation)'
+
+Output: 'ba_l5_amm.pdf'

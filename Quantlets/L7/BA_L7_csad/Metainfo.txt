@@ -1,0 +1,15 @@
+Name of QuantLet: 'BA_L7_csad'
+
+Published in: 'IoT & Blockchain (MDBI, FABIZ, ASE)'
+
+Description: 'Herding test of Chang, Cheng and Khorana (2000) on 19 cryptocurrencies: cross-sectional absolute deviation (CSAD) regressed on the absolute and squared equal-weighted market return with HAC(10) errors, full sample and rolling 365-day windows (EODHD daily log returns, January 2021 - October 2026).'
+
+Keywords: 'herding, CSAD, cross-sectional dispersion, Chang-Cheng-Khorana, HAC standard errors, rolling regression, cryptocurrency'
+
+Author: 'Daniel Traian Pele'
+
+Submitted: 'Sunday, 1 November 2026'
+
+Datafile: 'EODHD daily prices in the course repository (data/market)'
+
+Output: 'ba_l7_csad.pdf'

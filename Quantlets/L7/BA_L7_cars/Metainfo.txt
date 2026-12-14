@@ -1,0 +1,15 @@
+Name of QuantLet: 'BA_L7_cars'
+
+Published in: 'IoT & Blockchain (MDBI, FABIZ, ASE)'
+
+Description: 'Cumulative abnormal returns CAR[-1,+1] of Ether at the schedule and implementation dates of 13 Ethereum upgrades (market model against an equal-weighted index of 11 coins, estimation window [-250, -31]) with the 5% band of each event, and the cross-sectional and sign tests.'
+
+Keywords: 'event study, cumulative abnormal return, significance band, cross-sectional test, sign test, Ethereum upgrades, Merge, Pectra'
+
+Author: 'Daniel Traian Pele'
+
+Submitted: 'Sunday, 1 November 2026'
+
+Datafile: 'EODHD daily prices in the course repository (data/market)'
+
+Output: 'ba_l7_cars.pdf'

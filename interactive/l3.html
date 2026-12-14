@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lecture 3 · Crypto Indices: CRIX, VCRIX and Investible Index Funds</title>
+<link rel="icon" href="../logos/ida_square.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css?v=20261122a">
+<link rel="stylesheet" href="interactive.css?v=20261122a">
+<script>window.MFM_LANG = 'en';</script>
+<script src="https://cdn.jsdelivr.net/npm/plotly.js-dist-min@2.35.2/plotly.min.js"></script>
+<script src="l3_data.js?v=20261122a"></script>
+<script src="l3_text.js?v=20261122a"></script>
+<script src="common.js?v=20261122a"></script>
+<script src="l3.js?v=20261122a" defer></script>
+</head>
+<body>
+<header>
+  <div class="header-inner">
+    <a href="https://www.ase.ro" target="_blank" rel="noopener"><img class="header-logo" src="../logos/ase_logo.png" alt="ASE"></a>
+    <div class="header-title"><h1>IoT &amp; Blockchain</h1><p>Lecture 3 · Crypto Indices: CRIX, VCRIX and Investible Index Funds</p></div>
+    <a href="https://www.theida.net/" target="_blank" rel="noopener"><img class="header-logo" src="../logos/ida_logo.png" alt="IDA"></a>
+  </div>
+</header>
+<nav><ul>
+  <li><a href="../index.html#chapters">← Course site</a></li>
+  <li><a href="../pdfjs/web/viewer.html?file=../../EN/Lectures/lecture3_crypto_indices.pdf" target="_blank" rel="noopener">Lecture PDF</a></li>
+  <li><a href="../web/l3.html">Web lecture</a></li>
+  <li><a href="https://github.com/danpele/IoT-Blockchain/tree/main/Quantlets/L3" target="_blank" rel="noopener">Quantlets</a></li>
+</ul></nav>
+<main class="imain">
+<p class="lead">The slide of the lecture is on the left, the same figure on the right, computed in the browser from the same data. The ▶ button moves the parameter step by step.</p>
+<p class="toc"><a href="#s-why">Motivation for a Crypto Index</a> · <a href="#s-construct">Constructing CRIX</a> · <a href="#s-replica">Our Replication on Real Data</a> · <a href="#s-crix">The Real CRIX, 2017–2026</a> · <a href="#s-vcrix">VCRIX: A Volatility Index</a> · <a href="#s-product">Investible Index Products</a></p>
+<h2 class="sec" id="s-why">Motivation for a Crypto Index</h2>
+<section class="blk" id="survivorship">
+  <h3>Survivorship Bias: Ex-Ante and Ex-Post Baskets since 2018</h3>
+  <div class="pair">
+    <figure class="slide"><a href="../pdfjs/web/viewer.html?file=../../EN/Lectures/lecture3_crypto_indices.pdf#page=12" target="_blank" rel="noopener"><img src="slides/ba_l3_survivorship.jpg?v=20261122a" alt="Slide 11: Survivorship Bias: Ex-Ante and Ex-Post Baskets since 2018" loading="lazy"></a>
+      <figcaption>Slide 11</figcaption></figure>
+    <div class="live"><div class="ctls"><div class="ctl"><label for="sv-t">Purchase date (ex-ante selection on that day)</label><select id="sv-t"><option value="2018-01-01" selected>1 January 2018</option><option value="2019-01-01">1 January 2019</option><option value="2020-01-01">1 January 2020</option><option value="2021-01-01">1 January 2021</option><option value="2022-01-01">1 January 2022</option><option value="2023-01-01">1 January 2023</option><option value="2024-01-01">1 January 2024</option></select></div><div class="ctl"><label for="sv-n">Number of coins N: <b id="sv-n-v"></b></label><input type="range" id="sv-n" min="2" max="8" step="1" value="5"></div><div class="ctl"><label for="sv-w">Weights</label><select id="sv-w"><option value="eq" selected>equal weights</option><option value="cap">market-value weights</option></select></div><button class="btn play" id="sv-play" type="button"></button></div><div class="charts "><div class="chart" id="sv-chart"></div></div><ul class="out" id="sv-out"></ul></div>
+  </div>
+  <div class="ask"><span class="ask-tag">Question for the room</span> Switch the purchase date to 1 January 2024, with five coins and equal weights. How large is the gap between the ex-post and the ex-ante basket?</div>
+  <details><summary>Answer</summary><p>Very large: the ex-ante top 5 of 1 January 2024 (BTC, ETH, ADA, DOGE, LTC) returned −3.0% a year to 30 October 2026, the ex-post top 5 (BTC, ETH, ZEC, DOGE, XMR) 129.8% a year. The shorter the period, the more an ex-post list is made of the recent winners: Zcash enters the top 3 only after its rise in 2025–2026. From 1 January 2018 the gap is 17.6% against 7.1% a year; with N = 2 it disappears, because Bitcoin and Ethereum are the top two at both dates.</p></details>
+</section><h2 class="sec" id="s-construct">Constructing CRIX</h2>
+<section class="blk" id="aic-rule">
+  <h3>The Decision Curve on Our Data</h3>
+  <div class="pair">
+    <figure class="slide"><a href="../pdfjs/web/viewer.html?file=../../EN/Lectures/lecture3_crypto_indices.pdf#page=20" target="_blank" rel="noopener"><img src="slides/ba_l3_aic_curve.jpg?v=20261122a" alt="Slide 19: The Decision Curve on Our Data" loading="lazy"></a>
+      <figcaption>Slide 19</figcaption></figure>
+    <div class="live"><div class="ctls"><div class="ctl"><label for="ar-q">Quarterly reselection: <b id="ar-q-v"></b></label><input type="range" id="ar-q" min="0" max="34" step="1" value="34"></div><button class="btn play" id="ar-play" type="button"></button></div><div class="charts "><div class="chart" id="ar-chart"></div></div><ul class="out" id="ar-out"></ul></div>
+  </div>
+  <div class="ask"><span class="ask-tag">Question for the room</span> The ▶ button runs through the 35 quarterly reselections, March 2018 to September 2026. How often does the first rise of the AIC choose only two constituents?</div>
+  <details><summary>Answer</summary><p>In 9 of 35 quarters; 3 constituents in 13, 4 in 11, 5 and 6 once each (mean 3.2). The curve always falls steeply from k = 1 to k = 2 (adding Ethereum) and is almost flat after that, so the choice between 2, 3 and 4 moves from quarter to quarter. The smoothed AIC rule (six months, polynomial) chooses 3 in 30 of the 35 quarters: smoothing over six months makes the number of constituents more stable.</p></details>
+</section><h2 class="sec" id="s-replica">Our Replication on Real Data</h2>
+<section class="blk" id="replica">
+  <h3>The Replica against the Real CRIX</h3>
+  <div class="pair">
+    <figure class="slide"><a href="../pdfjs/web/viewer.html?file=../../EN/Lectures/lecture3_crypto_indices.pdf#page=26" target="_blank" rel="noopener"><img src="slides/ba_l3_replica_vs_crix.jpg?v=20261122a" alt="Slide 25: The Replica against the Real CRIX" loading="lazy"></a>
+      <figcaption>Slide 25</figcaption></figure>
+    <div class="live"><div class="ctls"><div class="ctl"><label for="rp-r">Number of constituents</label><select id="rp-r"><option value="e" selected>first rise of the AIC (ECRIX), as in the slides</option><option value="f">global minimum of the AIC (EFCRIX)</option><option value="c">smoothed AIC rule (six months, polynomial)</option><option value="tmi">all eligible coins (TMI)</option><option value="1">fixed: top 1 coin</option><option value="2">fixed: top 2 coins</option><option value="3">fixed: top 3 coins</option><option value="4">fixed: top 4 coins</option><option value="5">fixed: top 5 coins</option><option value="6">fixed: top 6 coins</option><option value="7">fixed: top 7 coins</option></select></div><div class="ctl"><label for="rp-c">Weights</label><select id="rp-c"><option value="none" selected>market-value weights</option><option value="cap">capped below 50%</option></select></div></div><div class="charts "><div class="chart" id="rp-chart"></div></div><ul class="out" id="rp-out"></ul></div>
+  </div>
+  <div class="ask"><span class="ask-tag">Question for the room</span> Change the number of constituents: the AIC rules, the TMI, or a fixed top 1 to 7. Which choice tracks the published CRIX best, and by how much?</div>
+  <details><summary>Answer</summary><p>All choices with 3 to 7 coins are close: tracking error 9.0% (top 5) to 9.4% (top 3) a year, correlation 0.989–0.990; the AIC rules give 9.3%. Bitcoin alone (top 1) has 15.6% and correlation 0.971; the top 2 has 10.0%. Capping the weights below 50% raises the tracking error of the ECRIX replica from 9.3% to 14.5%. Beyond the first two or three coins the remaining gap comes from coins outside our ten-coin universe, not from the rule.</p></details>
+</section><h2 class="sec" id="s-crix">The Real CRIX, 2017–2026</h2>
+<section class="blk" id="crix-path">
+  <h3>CRIX, 2017–2026</h3>
+  <div class="pair">
+    <figure class="slide"><a href="../pdfjs/web/viewer.html?file=../../EN/Lectures/lecture3_crypto_indices.pdf#page=29" target="_blank" rel="noopener"><img src="slides/ba_l3_crix_path.jpg?v=20261122a" alt="Slide 28: CRIX, 2017–2026" loading="lazy"></a>
+      <figcaption>Slide 28</figcaption></figure>
+    <div class="live"><div class="ctls"><div class="ctl"><label for="cp-a">From</label><select id="cp-a"><option value="2017-09-06">6 September 2017 (first value)</option><option value="2018-03-16" selected>16 March 2018 (official history)</option><option value="2019-01-01">1 January 2019</option><option value="2020-01-01">1 January 2020</option><option value="2021-01-01">1 January 2021</option><option value="2022-01-01">1 January 2022</option><option value="2023-01-01">1 January 2023</option><option value="2024-01-01">1 January 2024</option><option value="2025-01-01">1 January 2025</option></select></div><div class="ctl"><label for="cp-b">To</label><select id="cp-b"><option value="2018-12-31">31 December 2018</option><option value="2019-12-31">31 December 2019</option><option value="2020-12-31">31 December 2020</option><option value="2021-12-31">31 December 2021</option><option value="2022-12-31">31 December 2022</option><option value="2023-12-31">31 December 2023</option><option value="2024-12-31">31 December 2024</option><option value="2025-12-31">31 December 2025</option><option value="2026-10-31" selected>31 October 2026</option></select></div></div><div class="charts "><div class="chart" id="cp-chart"></div></div><ul class="out" id="cp-out"></ul></div>
+  </div>
+  <div class="ask"><span class="ask-tag">Question for the room</span> Choose the period 1 January 2023 – 31 October 2026. Did the broad index CRIX beat Bitcoin?</div>
+  <details><summary>Answer</summary><p>No: CAGR 40.4% for CRIX against 49.3% for Bitcoin, with volatility 47.4% against 46.1% and maximum drawdowns of −56.1% against −53.1%. Over the official history (16 March 2018 – 31 October 2026) the picture is the same: 24.0% against 29.4% a year. In this period Bitcoin's share of the market rose, so a market-value index of many coins grew more slowly and was not less volatile.</p></details>
+</section>
+<section class="blk" id="drawdowns">
+  <h3>Drawdowns of CRIX and Bitcoin</h3>
+  <div class="pair">
+    <figure class="slide"><a href="../pdfjs/web/viewer.html?file=../../EN/Lectures/lecture3_crypto_indices.pdf#page=32" target="_blank" rel="noopener"><img src="slides/ba_l3_crix_drawdown.jpg?v=20261122a" alt="Slide 31: Drawdowns of CRIX and Bitcoin" loading="lazy"></a>
+      <figcaption>Slide 31</figcaption></figure>
+    <div class="live"><div class="ctls"><div class="ctl"><label for="dd-d">Threshold below the record: <b id="dd-d-v"></b></label><input type="range" id="dd-d" min="10" max="90" step="5" value="50"></div><button class="btn play" id="dd-play" type="button"></button></div><div class="charts "><div class="chart" id="dd-chart"></div></div><ul class="out" id="dd-out"></ul></div>
+  </div>
+  <div class="ask"><span class="ask-tag">Question for the room</span> At 50%, CRIX spent 48.8% of the days more than 50% below its record, Bitcoin 39.9%. What are the shares at 70%?</div>
+  <details><summary>Answer</summary><p>17.5% of the days for CRIX and 9.5% for Bitcoin. CRIX has two falls deeper than 70%: 2018 (−87.1%, record again on 31 December 2020) and 2021–2022 (−77.4%, record again on 11 November 2024). The broad index stays deeper under water for longer than Bitcoin, because the smaller coins fall more in crypto winters.</p></details>
+</section><h2 class="sec" id="s-vcrix">VCRIX: A Volatility Index</h2>
+<section class="blk" id="vcrix">
+  <h3>VCRIX, 2018–2026</h3>
+  <div class="pair">
+    <figure class="slide"><a href="../pdfjs/web/viewer.html?file=../../EN/Lectures/lecture3_crypto_indices.pdf#page=37" target="_blank" rel="noopener"><img src="slides/ba_l3_vcrix_path.jpg?v=20261122a" alt="Slide 36: VCRIX, 2018–2026" loading="lazy"></a>
+      <figcaption>Slide 36</figcaption></figure>
+    <div class="live"><div class="ctls"><div class="ctl"><label for="vr-w">Window of the realised volatility: <b id="vr-w-v"></b></label><input type="range" id="vr-w" min="5" max="120" step="1" value="30"></div><div class="ctl"><label for="vr-l">Realised volatility of</label><select id="vr-l"><option value="1" selected>the previous day (t − 1)</option><option value="0">the same day (t)</option></select></div><button class="btn play" id="vr-play" type="button"></button></div><div class="charts "><div class="chart" id="vr-chart"></div></div><ul class="out" id="vr-out"></ul></div>
+  </div>
+  <div class="ask"><span class="ask-tag">Question for the room</span> The ▶ button changes the window of the realised volatility from 7 to 90 days. For which window does VCRIX correlate most with the realised volatility of the previous day?</div>
+  <details><summary>Answer</summary><p>At exactly 30 days: correlation 0.943 (21 days 0.873, 45 days 0.839, 90 days 0.657); a scan of every window from 5 to 120 days peaks at 30. This is consistent with the construction of VCRIX on a 30-day realised volatility (Kim, Trimborn and Härdle, 2021). With the same-day volatility the correlation is lower, 0.930: VCRIX on day t reflects the returns up to day t − 1.</p></details>
+</section>
+<section class="blk" id="vcrix-returns">
+  <h3>Volatility after Falls and Rises</h3>
+  <div class="pair">
+    <figure class="slide"><a href="../pdfjs/web/viewer.html?file=../../EN/Lectures/lecture3_crypto_indices.pdf#page=39" target="_blank" rel="noopener"><img src="slides/ba_l3_vcrix_leverage.jpg?v=20261122a" alt="Slide 38: Volatility after Falls and Rises" loading="lazy"></a>
+      <figcaption>Slide 38</figcaption></figure>
+    <div class="live"><div class="ctls"><div class="ctl"><label for="vl-t">Threshold of a large move: <b id="vl-t-v"></b></label><input type="range" id="vl-t" min="1" max="12" step="0.5" value="5"></div><button class="btn play" id="vl-play" type="button"></button></div><div class="charts "><div class="chart" id="vl-chart"></div></div><ul class="out" id="vl-out"></ul></div>
+  </div>
+  <div class="ask"><span class="ask-tag">Question for the room</span> Raise the threshold of a large move to 10%. What happens to VCRIX the day after a fall of more than 10%, and after a rise of more than 10%?</div>
+  <details><summary>Answer</summary><p>After the 35 falls of more than 10% the log of VCRIX rises by 21.6% on average, after the 19 rises of more than 10% by 18.3%; on the other days it falls slightly (−0.4%). Large moves in either direction raise the volatility index; the effect after falls is somewhat larger, as the leverage effect suggests, but rises also raise it, because VCRIX is built from squared returns.</p></details>
+</section>
+<section class="blk" id="garch-vcrix">
+  <h3>VCRIX against GARCH and Realised Volatility</h3>
+  <div class="pair">
+    <figure class="slide"><a href="../pdfjs/web/viewer.html?file=../../EN/Lectures/lecture3_crypto_indices.pdf#page=41" target="_blank" rel="noopener"><img src="slides/ba_l3_vcrix_garch.jpg?v=20261122a" alt="Slide 40: VCRIX against GARCH and Realised Volatility" loading="lazy"></a>
+      <figcaption>Slide 40</figcaption></figure>
+    <div class="live"><div class="ctls"><div class="ctl"><label for="gv-k">Shift k: VCRIX on day t against the other measure on day t + k: <b id="gv-k-v"></b></label><input type="range" id="gv-k" min="-10" max="10" step="1" value="0"></div><button class="btn play" id="gv-play" type="button"></button></div><div class="charts "><div class="chart" id="gv-chart"></div></div><ul class="out" id="gv-out"></ul></div>
+  </div>
+  <div class="ask"><span class="ask-tag">Question for the room</span> The ▶ button shifts the GARCH and realised volatility series against VCRIX by k = −10 to +10 days. At which shift is the correlation of VCRIX with the realised volatility highest?</div>
+  <details><summary>Answer</summary><p>At k = −1: 0.931, against 0.916 at k = 0, i.e. VCRIX on day t matches the 30-day realised volatility of day t − 1. For the GARCH one-day-ahead volatility the maximum is at k = 0 (0.844), since it is already a forecast made on day t − 1. For positive k the correlations fall (GARCH 0.53 at k = +10): VCRIX does not anticipate future volatility better than the two models.</p></details>
+</section><h2 class="sec" id="s-product">Investible Index Products</h2>
+<section class="blk" id="etf-tracking">
+  <h3>A Spot Bitcoin Fund against Bitcoin</h3>
+  <div class="pair">
+    <figure class="slide"><a href="../pdfjs/web/viewer.html?file=../../EN/Lectures/lecture3_crypto_indices.pdf#page=45" target="_blank" rel="noopener"><img src="slides/ba_l3_etf_tracking.jpg?v=20261122a" alt="Slide 44: A Spot Bitcoin Fund against Bitcoin" loading="lazy"></a>
+      <figcaption>Slide 44</figcaption></figure>
+    <div class="live"><div class="ctls"><div class="ctl"><label for="et-c">Bitcoin price used as the benchmark</label><select id="et-c"><option value="16" selected>16:00 New York (IBIT closing time)</option><option value="00">24:00 UTC (daily close)</option></select></div><div class="ctl"><label for="et-s">Start of the period: <b id="et-s-v"></b></label><input type="range" id="et-s" min="0" max="637" step="1" value="0"></div></div><div class="charts "><div class="chart" id="et-ratio"></div><div class="chart" id="et-hist"></div></div><ul class="out" id="et-out"></ul></div>
+  </div>
+  <div class="ask"><span class="ask-tag">Question for the room</span> Move the start of the period to July 2025 and switch the benchmark clock. What happens to the tracking error and to the tracking difference?</div>
+  <details><summary>Answer</summary><p>With Bitcoin at 16:00 New York the tracking error falls to 1.7% a year (from 3.5% since January 2024), with Bitcoin at 24:00 UTC it is still 16.1%: most of the latter is the time gap between the two prices, not the fund. The tracking difference with synchronous prices stays near −0.26% a year, close to the sponsor fee of 0.25%; with midnight prices it is a noisy −0.06%.</p></details>
+</section>
+<p class="src foot">Royalton CRIX and VCRIX: daily values from the chart data of <a href="https://www.thecrix.de" target="_blank" rel="noopener">thecrix.de</a> (CRIX 6 September 2017 – 6 November 2026, VCRIX from 4 January 2018; no values on 22 March, 14 May – 7 June, 31 August and 5 November 2026). Coins: EODHD daily closes and volumes to 30 October 2026, current supply from the Coin Metrics Community API; market value = price × supply. IBIT: EODHD adjusted close; Bitcoin at 16:00 New York from EODHD hourly prices. Replica rules and GARCH estimates: Slides/code/l3_indices.py.</p>
+</main>
+</body>
+</html>

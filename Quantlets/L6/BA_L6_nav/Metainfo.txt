@@ -1,0 +1,15 @@
+Name of QuantLet: 'BA_L6_nav'
+
+Published in: 'IoT & Blockchain (MDBI, FABIZ, ASE)'
+
+Description: 'Value of 1 USD and drawdown of three long-only stablecoin portfolios (equal weight, global minimum variance, linear lambda from the De-pegging Pressure Index penalties), rebalanced weekly, 30 June 2020 - 23 October 2026, EODHD reference-adjusted returns; the period extends past the collapse of sUSD.'
+
+Keywords: 'stablecoins, portfolio, drawdown, global minimum variance, backtesting, sUSD'
+
+Author: 'Daniel Traian Pele'
+
+Submitted: 'Sunday, 1 November 2026'
+
+Datafile: 'EODHD daily prices in the course repository (data/market): 10 stablecoins, EUR/USD, XAU/USD, DXY, VIX, S&P 500, 1-year US Treasury yield'
+
+Output: 'ba_l6_nav.pdf'

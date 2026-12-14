@@ -1,0 +1,15 @@
+Name of QuantLet: 'BA_L3_crix_years'
+
+Published in: 'IoT & Blockchain (MDBI, FABIZ, ASE)'
+
+Description: 'Simple returns of CRIX and Bitcoin per calendar year, 16 March 2018 to 31 October 2026.'
+
+Keywords: 'CRIX, Bitcoin, annual returns, altcoins'
+
+Author: 'Daniel Traian Pele'
+
+Submitted: 'Saturday, 7 November 2026'
+
+Datafile: 'Royalton CRIX and VCRIX daily values from the chart data of thecrix.de (data/indices); EODHD Bitcoin daily close'
+
+Output: 'ba_l3_crix_years.pdf'

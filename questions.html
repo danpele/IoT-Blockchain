@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IoT &amp; Blockchain - Exam Question Bank</title>
+    <meta name="robots" content="noindex">
+    <link rel="icon" href="logos/ida_square.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/site.css?v=20261214a">
+    <link rel="stylesheet" href="assets/ba.css?v=20261214a">
+    <script>window.MFM_LANG = 'en';</script>
+    <script src="assets/config.js?v=20261214a"></script>
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+    <script src="assets/portal.js?v=20261214a"></script>
+    <script src="assets/questions.js?v=20261214a"></script>
+</head>
+<body class="exam-page">
+
+    <header>
+        <div class="header-inner">
+            <img class="header-logo" src="logos/ase_logo.png" alt="ASE">
+            <div class="header-title">
+                <h1>IoT &amp; Blockchain</h1>
+                <p>Exam question bank for the seminar teachers</p>
+            </div>
+            <img class="header-logo" src="logos/ida_logo.png" alt="IDA">
+        </div>
+    </header>
+
+    <main class="exam-main">
+        <section class="exam-rules">
+            <h2>How it works</h2>
+            <ul>
+                <li>Sign in with the Google account that the course instructor added to the list of collaborators (an ASE or a Gmail account).</li>
+                <li>Each question has one correct answer and 2 to 5 options. Students see the options in a random order, so do not write “all of the above” or refer to an option by its letter.</li>
+                <li>Pair id (optional): give the same pair id to two versions of the same question. A student gets only one version of a pair. Leave it empty if the question has no second version.</li>
+                <li>Image (optional): the https:// address of a chart or a table, shown above the question.</li>
+                <li>You see and change only your own questions. Questions cannot be added, changed or deleted while the exam is open.</li>
+                <li>What the sign-in records: <a href="privacy.html">privacy notice</a>.</li>
+            </ul>
+        </section>
+
+        <section class="quiz-login" id="qb-gate"></section>
+
+        <section id="qb-main" hidden>
+            <p id="qb-who"></p>
+            <p class="att-msg err" id="qb-lock" hidden>The question bank is locked: the exam is open or has been opened. Ask the course instructor if you need a change.</p>
+            <form class="qb-form" id="qb-form" autocomplete="off">
+                <h2 id="qb-form-title">Add a question</h2>
+                <div class="qb-field" id="qb-part-row" hidden>
+                    <label for="qb-part">Part</label>
+                    <input id="qb-part" maxlength="30" placeholder="e.g. Hakiri">
+                </div>
+                <div class="qb-field">
+                    <label for="qb-stem">Question</label>
+                    <textarea id="qb-stem" rows="4" maxlength="3000" required></textarea>
+                </div>
+                <fieldset class="qb-field">
+                    <legend>Options (at least 2); mark the correct one</legend>
+                    <div id="qb-options"></div>
+                </fieldset>
+                <div class="qb-grid">
+                    <div class="qb-field">
+                        <label for="qb-slot">Pair id (optional)</label>
+                        <input id="qb-slot" maxlength="40" placeholder="e.g. MQTT1">
+                    </div>
+                    <div class="qb-field">
+                        <label for="qb-image">Image address (optional)</label>
+                        <input id="qb-image" maxlength="500" placeholder="https://...">
+                    </div>
+                </div>
+                <details class="qb-field" id="qb-case-box">
+                    <summary>Part of a case (optional)</summary>
+                    <p class="qb-help">Questions with the same case id are shown together, after a common text. Write the case text in one of them.</p>
+                    <label for="qb-case">Case id</label> <input id="qb-case" maxlength="40">
+                    <label for="qb-case-title">Case title</label> <input id="qb-case-title" maxlength="200">
+                    <label for="qb-case-text">Case text</label> <textarea id="qb-case-text" rows="4" maxlength="5000"></textarea>
+                </details>
+                <div class="qb-actions">
+                    <button class="btn btn-primary" type="submit" id="qb-save">Save the question</button>
+                    <button class="btn btn-outline" type="button" id="qb-cancel" hidden>Cancel the edit</button>
+                </div>
+                <p class="att-msg" id="qb-msg" aria-live="polite"></p>
+            </form>
+            <h2 id="qb-list-title">Your questions</h2>
+            <div id="qb-list"></div>
+        </section>
+    </main>
+
+    <noscript><p style="text-align:center;padding:1rem">This page needs JavaScript.</p></noscript>
+</body>
+</html>

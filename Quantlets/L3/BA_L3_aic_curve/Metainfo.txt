@@ -1,0 +1,15 @@
+Name of QuantLet: 'BA_L3_aic_curve'
+
+Published in: 'IoT & Blockchain (MDBI, FABIZ, ASE)'
+
+Description: 'AIC of candidate CRIX-type indices with k constituents on the 90 days to 30 September 2026 (first-rise rule), and a smoothed polynomial fitted to the AIC curves of six month-ends.'
+
+Keywords: 'CRIX, Akaike information criterion, kernel density, leave-one-out, smoothing, number of constituents'
+
+Author: 'Daniel Traian Pele'
+
+Submitted: 'Saturday, 7 November 2026'
+
+Datafile: 'EODHD daily prices and USD volumes of ten coins (data/market) and Coin Metrics Community API current supply (data/indices/coin_supply_coinmetrics.csv)'
+
+Output: 'ba_l3_aic_curve.pdf'

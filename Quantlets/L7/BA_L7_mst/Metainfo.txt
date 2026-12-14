@@ -1,0 +1,15 @@
+Name of QuantLet: 'BA_L7_mst'
+
+Published in: 'IoT & Blockchain (MDBI, FABIZ, ASE)'
+
+Description: 'Pearson correlation matrix of daily log returns of 19 cryptocurrencies (EODHD, January 2021 - October 2026) and the minimum spanning tree (MST) built on the Mantegna distance d = sqrt(2(1 - rho)); node size grows with the MST degree.'
+
+Keywords: 'correlation network, minimum spanning tree, Mantegna distance, cryptocurrency, hub, degree, network topology'
+
+Author: 'Daniel Traian Pele'
+
+Submitted: 'Sunday, 1 November 2026'
+
+Datafile: 'EODHD daily prices in the course repository (data/market)'
+
+Output: 'ba_l7_mst.pdf'

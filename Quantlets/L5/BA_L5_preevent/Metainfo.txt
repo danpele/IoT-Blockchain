@@ -1,0 +1,15 @@
+Name of QuantLet: 'BA_L5_preevent'
+
+Published in: 'IoT & Blockchain (MDBI, FABIZ, ASE)'
+
+Description: 'Median and interquartile range, across the 30 episodes of USDC priced in USDT beyond 15 basis points (January 2022 to 23 October 2026), of the absolute deviation in the 48 hours before the first breach hour, against the median over all hours. Data: EODHD hourly aggregated prices.'
+
+Keywords: 'stablecoins, depeg, early warning, event study, lead time, USDC, USDT, hourly data'
+
+Author: 'Daniel Traian Pele'
+
+Submitted: 'Sunday, 1 November 2026'
+
+Datafile: 'EODHD hourly prices in the course repository (data/hourly)'
+
+Output: 'ba_l5_preevent.pdf'

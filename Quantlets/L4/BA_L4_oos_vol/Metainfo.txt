@@ -1,0 +1,15 @@
+Name of QuantLet: 'BA_L4_oos_vol'
+
+Published in: 'IoT & Blockchain (MDBI, FABIZ, ASE)'
+
+Description: 'Out-of-sample check of GARCH(1,1)-t volatility forecasts for Bitcoin, Ethereum, the S&P 500 and gold over 19 September - 23 October 2026: realised absolute returns, one-step forecasts with parameters frozen on 18 September 2026, the 18 September forecast path and the realised root mean square return.'
+
+Keywords: 'out-of-sample, volatility forecast, GARCH, IGARCH, realised volatility, Bitcoin, Ethereum'
+
+Author: 'Daniel Traian Pele'
+
+Submitted: 'Sunday, 1 November 2026'
+
+Datafile: 'EODHD daily prices in the course repository (data/market)'
+
+Output: 'ba_oos_vol.pdf'

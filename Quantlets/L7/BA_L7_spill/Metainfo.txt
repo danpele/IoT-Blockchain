@@ -1,0 +1,15 @@
+Name of QuantLet: 'BA_L7_spill'
+
+Published in: 'IoT & Blockchain (MDBI, FABIZ, ASE)'
+
+Description: 'Diebold-Yilmaz spillover table of 8 large cryptocurrencies from a vector autoregression with lag chosen by AIC and the generalised forecast-error variance decomposition at a 10-day horizon (EODHD daily log returns, January 2021 - October 2026); rolling total spillover index on 200-day windows with a VAR(2), and full-sample net spillovers.'
+
+Keywords: 'spillover index, Diebold-Yilmaz, vector autoregression, variance decomposition, connectedness, net transmitter, cryptocurrency'
+
+Author: 'Daniel Traian Pele'
+
+Submitted: 'Sunday, 1 November 2026'
+
+Datafile: 'EODHD daily prices in the course repository (data/market)'
+
+Output: 'ba_l7_spill.pdf'

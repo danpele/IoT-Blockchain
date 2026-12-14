@@ -1,0 +1,15 @@
+Name of QuantLet: 'BA_L4_density_var'
+
+Published in: 'IoT & Blockchain (MDBI, FABIZ, ASE)'
+
+Description: 'GARCH(1,1)-t forecast density of the Bitcoin return on 19 September 2026 against a Normal density with the same mean and standard deviation, with the VaR 1% and ES 2.5% of each; the level at which the two VaRs cross.'
+
+Keywords: 'Value-at-Risk, Expected Shortfall, Student-t, forecast density, GARCH, Bitcoin'
+
+Author: 'Daniel Traian Pele'
+
+Submitted: 'Sunday, 1 November 2026'
+
+Datafile: 'EODHD daily prices in the course repository (data/market)'
+
+Output: 'ba_l4_density_var.pdf'

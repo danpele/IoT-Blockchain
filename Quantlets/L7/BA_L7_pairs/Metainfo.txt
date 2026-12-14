@@ -1,0 +1,15 @@
+Name of QuantLet: 'BA_L7_pairs'
+
+Published in: 'IoT & Blockchain (MDBI, FABIZ, ASE)'
+
+Description: 'Scatter plots of daily log returns of Bitcoin against Ether (highest correlation with BTC, 0.82) and against Tron (lowest, 0.52), January 2021 - October 2026 (EODHD), with least-squares lines, the share of days with the same sign and the Mantegna distance.'
+
+Keywords: 'correlation, scatter plot, least-squares slope, Mantegna distance, Bitcoin, Ether, Tron, co-movement'
+
+Author: 'Daniel Traian Pele'
+
+Submitted: 'Sunday, 1 November 2026'
+
+Datafile: 'EODHD daily prices in the course repository (data/market)'
+
+Output: 'ba_l7_pairs.pdf'

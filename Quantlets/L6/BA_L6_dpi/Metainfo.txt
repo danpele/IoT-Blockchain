@@ -1,0 +1,15 @@
+Name of QuantLet: 'BA_L6_dpi'
+
+Published in: 'IoT & Blockchain (MDBI, FABIZ, ASE)'
+
+Description: 'The De-pegging Pressure Index (DPI), the mean penalty selected by generalised approximate cross-validation (GACV) in rolling 90-day 5% Quantile Lasso equations of 10 stablecoins, April 2020 - October 2026 (EODHD data), coloured by quintile, with six stress events, annual medians and a log-linear trend with heteroskedasticity and autocorrelation consistent (HAC) standard errors. Estimated every 7th day by default; set FULL_DAILY = True for the daily index of the lecture.'
+
+Keywords: 'stablecoins, De-pegging Pressure Index, quantile regression, Lasso, Financial Risk Meter, tail dependence, regimes, HAC'
+
+Author: 'Daniel Traian Pele'
+
+Submitted: 'Sunday, 1 November 2026'
+
+Datafile: 'EODHD daily prices in the course repository (data/market): 10 stablecoins, EUR/USD, XAU/USD, DXY, VIX, S&P 500, 1-year US Treasury yield'
+
+Output: 'ba_l6_dpi.pdf'

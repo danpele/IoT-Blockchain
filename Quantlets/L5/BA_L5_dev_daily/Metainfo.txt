@@ -1,0 +1,15 @@
+Name of QuantLet: 'BA_L5_dev_daily'
+
+Published in: 'IoT & Blockchain (MDBI, FABIZ, ASE)'
+
+Description: 'Daily deviations from the 1 USD peg, in basis points, of the closing price and of the intraday low of USDT, USDC and DAI, from 1 January 2021 to 23 October 2026, with a band of plus or minus 15 basis points; summary statistics of the deviations. Data: EODHD daily aggregated prices.'
+
+Keywords: 'stablecoins, peg deviation, basis points, USDT, USDC, DAI, intraday low, heavy tails'
+
+Author: 'Daniel Traian Pele'
+
+Submitted: 'Sunday, 1 November 2026'
+
+Datafile: 'EODHD daily prices in the course repository (data/market)'
+
+Output: 'ba_l5_dev_daily.pdf'

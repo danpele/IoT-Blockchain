@@ -1,0 +1,190 @@
+/* IoT & Blockchain: additions to the shared MFM stylesheet (site.css) */
+.badge-date { background: rgba(255,255,255,0.18); color: white; border: 1px solid rgba(255,255,255,0.6); }
+.section-intro { max-width: 60rem; margin-bottom: 1rem; }
+.table-wrap { overflow-x: auto; }
+table.sessions { width: 100%; border-collapse: collapse; font-size: 0.92rem; background: var(--white); }
+table.sessions th { background: var(--main-blue); color: white; text-align: left; padding: 0.55rem 0.7rem; }
+table.sessions td { padding: 0.5rem 0.7rem; border-bottom: 1px solid var(--border); vertical-align: top; }
+table.sessions td.c { white-space: nowrap; color: var(--main-blue); }
+table.sessions tr:nth-child(even) td { background: var(--light-gray); }
+@media (max-width: 600px) {
+    table.sessions { font-size: 0.85rem; }
+    table.sessions th, table.sessions td { padding: 0.4rem 0.45rem; }
+}
+
+/* ---------------- attendance, instructor panel, online exam ---------------- */
+.btn-sm { padding: 0.25rem 0.7rem; font-size: 0.85rem; }
+.att-form { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; margin: 0.6rem 0; }
+.att-form label { font-weight: 600; color: var(--main-blue); }
+.code-input { font: 700 1.4rem/1.2 ui-monospace, Menlo, monospace; letter-spacing: 0.25em; text-transform: uppercase;
+              width: 8.5rem; padding: 0.35rem 0.6rem; border: 2px solid var(--main-blue); border-radius: 8px; }
+.att-msg { min-height: 1.4em; font-weight: 600; }
+.att-msg.ok, strong.ok { color: var(--forest); }
+.att-msg.err, strong.err { color: var(--ida-red); }
+.exam-cta { margin-top: 1rem; }
+.teacher-link { margin-top: 1.4rem; font-size: 0.85rem; }
+.teacher-link .teacher-btn { color: var(--main-blue); }
+.teacher-box { margin-top: 0.8rem; padding: 1rem 1.2rem; border: 1px dashed var(--main-blue); border-radius: 10px; }
+.teacher-box[hidden] { display: none; }
+.tp-row { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; margin: 0.5rem 0; }
+.tp-row select, .tp-row input[type=time] { padding: 0.3rem; max-width: 100%; }
+.tp-att { font-size: 0.85rem; margin-top: 0.5rem; }
+.code-display { background: var(--white); text-align: center; padding: 1rem; border-radius: 10px; margin: 0.8rem 0; }
+.code-display:fullscreen { display: flex; flex-direction: column; justify-content: center; }
+.code-display[hidden] { display: none; }
+.cd-label { color: var(--main-blue); font-size: 1.2rem; font-weight: 600; }
+.cd-main { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 2rem; margin: 0.6rem 0; }
+.cd-code { font: 800 clamp(3.5rem, 14vw, 9rem)/1 ui-monospace, Menlo, monospace; letter-spacing: 0.15em; color: var(--ida-red); }
+.code-display:fullscreen .cd-code { font-size: 22vh; }
+.code-display:fullscreen .cd-qr img, .code-display:fullscreen .cd-qr canvas { width: 40vh !important; height: 40vh !important; }
+.cd-url, .cd-next { color: var(--main-blue); font-size: 0.95rem; }
+
+.exam-main { max-width: 900px; margin: 0 auto; padding: 1.5rem 16px 4rem; }
+.exam-rules { margin-bottom: 1.2rem; }
+.exam-rules h2 { color: var(--main-blue); font-size: 1.2rem; margin-bottom: 0.4rem; }
+.exam-rules ul { padding-left: 1.2rem; }
+.ex-bar { position: sticky; top: 0; z-index: 5; display: flex; flex-wrap: wrap; gap: 0.4rem 1.2rem; align-items: center;
+          justify-content: space-between; background: var(--main-blue); color: white; padding: 0.55rem 0.9rem; border-radius: 0 0 8px 8px; font-size: 0.9rem; }
+.ex-timer { font-size: 1.1rem; font-variant-numeric: tabular-nums; }
+.ex-timer.low { color: #FFD54F; }
+.ex-save.err { color: #FFD54F; font-weight: 600; }
+.ex-part { color: var(--main-blue); margin: 1.8rem 0 0.6rem; font-size: 1.35rem; }
+.ex-weight { font-weight: 400; font-size: 0.95rem; }
+.ex-sec { color: var(--main-blue); margin: 1rem 0 0.4rem; }
+.ex-case { background: #f4f7fc; border: 1px solid #dbe3f0; border-radius: 10px; padding: 0.9rem 1rem; margin: 1.2rem 0 0.6rem; overflow-x: auto; }
+.ex-case h3 { color: var(--main-blue); font-size: 1.05rem; margin-bottom: 0.4rem; }
+.ex-case table { border-collapse: collapse; margin: 0.6rem 0; font-size: 0.88rem; background: white; }
+.ex-case th, .ex-case td { border: 1px solid var(--border); padding: 0.3rem 0.55rem; text-align: right; white-space: nowrap; }
+.ex-case th:first-child, .ex-case td:first-child { text-align: left; }
+.ex-case th { background: var(--main-blue); color: white; }
+.ex-case .note { font-size: 0.85rem; }
+.ex-q { border: 1px solid var(--border); border-radius: 10px; padding: 0.7rem 1rem 0.8rem; margin: 0.8rem 0; min-width: 0; }
+.ex-num { font-weight: 700; color: var(--main-blue); padding: 0 0.3rem; }
+.ex-stem { margin-bottom: 0.5rem; }
+.ex-opt { display: flex; gap: 0.45rem; align-items: baseline; padding: 0.3rem 0.4rem; border-radius: 6px; cursor: pointer; }
+.ex-opt:hover { background: var(--light-gray); }
+.ex-opt input { flex: none; transform: translateY(1px); }
+.ex-letter { font-weight: 600; color: var(--main-blue); flex: none; }
+.ex-end { text-align: center; margin-top: 2rem; }
+.ex-done { font-size: 1.1rem; font-weight: 600; color: var(--forest); }
+.ex-dialog { position: fixed; inset: 0; background: rgba(0, 0, 0, 0.45); display: flex; align-items: center; justify-content: center; z-index: 20; padding: 16px; }
+.ex-dialog[hidden] { display: none; }
+.ex-dialog-box { background: white; border-radius: 12px; padding: 1.3rem 1.4rem; max-width: 30rem; }
+.ex-dialog-btns { display: flex; justify-content: flex-end; gap: 0.6rem; margin-top: 1rem; flex-wrap: wrap; }
+.objective-groups { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem 2rem; }
+.objective-groups h4 { color: var(--main-blue); margin-bottom: 0.4rem; }
+math { font-size: 1.05em; }
+.ex-case th { white-space: normal; vertical-align: bottom; min-width: 4.5rem; }
+
+.project-categories { margin-top: 2rem; }
+.project-categories h3 { color: var(--main-blue); margin-bottom: 0.4rem; }
+.project-categories td:first-child { min-width: 9rem; color: var(--main-blue); }
+.project-categories td:nth-child(2) { min-width: 11rem; }
+
+
+.seminar-card { background: var(--light-gray, #f4f4f4); border-left: 4px solid var(--main-blue); border-radius: 8px; padding: 1.2rem 1.4rem; max-width: 900px; }
+.seminar-card h3 { margin: 0.6rem 0 0.5rem; color: var(--main-blue); font-size: 1.2rem; line-height: 1.35; }
+.seminar-card .seminar-name { margin: 0; font-size: 1.05rem; }
+.seminar-card .seminar-role { margin: 0.1rem 0 0.7rem; color: #555; }
+.seminar-card .seminar-bio { margin: 0; line-height: 1.6; }
+.seminar-card .badge-date { background: var(--main-blue); color: #fff; border-color: var(--main-blue); }
+@media (min-width: 901px) { nav ul { flex-wrap: wrap; row-gap: 0.2rem; max-width: 1320px; gap: 0.2rem; } nav a { white-space: nowrap; padding-left: 0.65rem; padding-right: 0.65rem; } }
+
+/* left sidebar with the page sections (wide screens only) */
+.side-toc { display: none; }
+@media (min-width: 1180px) {
+    main.with-side-toc { max-width: 1440px; display: grid; grid-template-columns: 200px minmax(0, 1fr); column-gap: 2rem; }
+    main.with-side-toc > section { grid-column: 2; min-width: 0; }
+    main.with-side-toc > .side-toc { display: block; grid-column: 1; grid-row: 1 / span 40; align-self: start; position: sticky; top: 90px; max-height: calc(100vh - 110px); overflow-y: auto; }
+}
+.side-toc-h { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #6b7280; margin: 0 0 0.5rem; }
+.side-toc ol { list-style: none; margin: 0; padding: 0; border-left: 2px solid #e3e7ee; }
+.side-toc li a { display: block; padding: 0.35rem 0 0.35rem 0.8rem; margin-left: -2px; border-left: 2px solid transparent; color: #374151; text-decoration: none; font-size: 0.9rem; line-height: 1.3; }
+.side-toc li a:hover { color: var(--main-blue); }
+.side-toc li a.on { color: var(--main-blue); font-weight: 600; border-left-color: var(--accent-red, #c8102e); }
+
+/* clip instead of hidden: hidden turns body into a scroll container and breaks the sticky sidebar */
+html, body { overflow-x: clip; }
+
+.seminar-card.has-photo { display: flex; gap: 1.6rem; align-items: flex-start; max-width: 1000px; }
+.seminar-photo { width: 150px; height: 150px; border-radius: 50%; object-fit: cover; flex: 0 0 150px; border: 3px solid #fff; box-shadow: 0 2px 8px rgba(0,0,0,0.12); }
+.seminar-text { min-width: 0; }
+@media (max-width: 640px) { .seminar-card.has-photo { flex-direction: column; align-items: center; } .seminar-text { text-align: left; } .seminar-photo { width: 120px; height: 120px; flex-basis: 120px; } }
+
+#seminar-card { display: flex; flex-direction: column; gap: 1.2rem; }
+.seminar-links { margin-top: 0.9rem; }
+#seminar-card .seminar-card { max-width: 1000px; }
+.sessions .btn-slides { display: inline-block; margin-top: 0.5rem; padding: 0.25rem 0.7rem; font-size: 0.85rem; }
+/* exam: question navigator in the sticky bar */
+.ex-nav { flex: 1 0 100%; display: flex; flex-wrap: wrap; gap: 0.25rem; }
+.ex-nav-btn { min-width: 1.9rem; padding: 0.15rem 0.3rem; border: 1px solid rgba(255, 255, 255, 0.7); border-radius: 5px; background: transparent;
+              color: white; font: inherit; font-size: 0.8rem; font-variant-numeric: tabular-nums; cursor: pointer; }
+.ex-nav-btn.done { background: white; color: var(--main-blue); font-weight: 700; }
+.ex-nav-btn:hover, .ex-nav-btn:focus-visible { outline: 2px solid #FFD54F; outline-offset: 1px; }
+.ex-q { scroll-margin-top: 7.5rem; }
+@media (max-width: 700px) {
+    .ex-nav { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 0.2rem; }
+    .ex-nav-btn { flex: none; }
+    .ex-q { scroll-margin-top: 9.5rem; }
+}
+/* exam: chart inside a question */
+.ex-fig { display: block; max-width: 100%; height: auto; margin: 0.2rem auto 0.7rem; background: white; }
+@media (max-width: 700px) {
+    .ex-stem { overflow-x: auto; }
+    .ex-fig { min-width: 640px; }   /* phones: the chart keeps a readable size and scrolls sideways */
+}
+/* exam: review after submission */
+#exam-review h2 { color: var(--main-blue); font-size: 1.2rem; margin: 1.4rem 0 0.4rem; }
+.ex-score { font-size: 1.15rem; font-weight: 700; color: var(--main-blue); }
+.ex-rev { border-left: 5px solid #c62828; }
+.ex-rev.ok { border-left-color: #2e7d32; }
+.ex-rev .ex-opt { cursor: default; }
+.ex-rev .ex-opt:hover { background: none; }
+.ex-rev .ex-opt.right { background: #e6f4ea; font-weight: 600; }
+.ex-rev .ex-opt.wrong { background: #fdecea; }
+.ex-rev .ex-opt em { font-style: normal; font-size: 0.85em; color: #555; }
+/* practice quizzes: chart inside a question */
+.quiz-fig { display: block; max-width: 100%; height: auto; margin: 0.2rem auto 0.7rem; background: white; }
+@media (max-width: 700px) {
+    .quiz-question p { overflow-x: auto; }
+    .quiz-fig { min-width: 640px; }
+}
+/* exam: reminder of a formula or definition under a question; tables inside a question */
+.ex-def { font-size: 0.86rem; color: #3d4a63; background: #f4f7fc; border-left: 3px solid var(--main-blue); padding: 0.3rem 0.6rem; margin: 0.35rem 0 0; }
+.ex-stem p { margin: 0 0 0.4rem; }
+.ex-stem { overflow-x: auto; }
+.ex-stem table { border-collapse: collapse; margin: 0.4rem 0 0.6rem; font-size: 0.88rem; background: white; }
+.ex-stem th, .ex-stem td { border: 1px solid var(--border); padding: 0.3rem 0.55rem; text-align: right; white-space: nowrap; }
+.ex-stem th:first-child, .ex-stem td:first-child { text-align: left; }
+.ex-stem th { background: var(--main-blue); color: white; white-space: normal; vertical-align: bottom; }
+/* exam: the text of the paper cannot be selected (a deterrent against copying it elsewhere) */
+#exam-paper { -webkit-user-select: none; user-select: none; }
+@media print { #exam-paper { display: none; } }
+
+/* instructor panel: grades table and per-student report */
+.tp-scroll { overflow-x: auto; }
+.tp-table { border-collapse: collapse; width: 100%; font-size: .9rem; background: #fff; color: #1a1a1a; }
+.tp-table th, .tp-table td { border: 1px solid #d5d9e0; padding: .35rem .5rem; text-align: left; white-space: nowrap; }
+.tp-table th { background: #eef1f6; }
+.tp-table tr.open td { background: #fff7e0; }
+.tp-table td.warn { background: #fde2e2; font-weight: 700; }
+.tp-report { background: #fff; color: #1a1a1a; padding: 1rem; border-radius: 8px; text-align: left; }
+/* question bank page (questions.html) and the bank panel of the instructor */
+.qb-form { border: 1px solid var(--border); border-radius: 10px; padding: 1rem 1.2rem; margin: 1rem 0 1.6rem; background: var(--white); }
+.qb-field { display: flex; flex-direction: column; gap: 0.25rem; margin: 0.6rem 0; border: 0; padding: 0; min-width: 0; }
+.qb-field input, .qb-field textarea, .tp-col textarea { padding: 0.4rem 0.5rem; font: inherit; border: 1px solid var(--border); border-radius: 6px; width: 100%; box-sizing: border-box; }
+.qb-field legend { font-weight: 600; margin-bottom: 0.3rem; }
+.qb-field label, .qb-field summary { font-weight: 600; }
+.qb-opt { display: flex; align-items: center; gap: 0.5rem; margin: 0.25rem 0; }
+.qb-opt input[type=radio] { flex: none; width: auto; }
+.qb-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 0 1rem; }
+.qb-help { font-size: 0.88rem; color: #555; }
+.qb-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.5rem; }
+.qb-item .ex-opt { cursor: default; }
+.tp-col { flex-direction: column; align-items: stretch; }
+.tp-num { width: 4.5rem; padding: 0.2rem; }
+#tp-bank h3 { margin-top: 1rem; color: var(--main-blue); }
+#tp-bank .err, #tp-bank .ok { font-weight: 600; }
+#tp-bank p.err { color: var(--ida-red); }
+.seminar-links .btn { margin: 0.15rem 0; } #seminar-cards { display: flex; flex-direction: column; gap: 1.2rem; }
+.qb-form [hidden], .exam-main [hidden] { display: none !important; }

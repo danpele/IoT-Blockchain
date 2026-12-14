@@ -1,0 +1,15 @@
+Name of QuantLet: 'BA_L5_rollvar'
+
+Published in: 'IoT & Blockchain (MDBI, FABIZ, ASE)'
+
+Description: 'Value-at-risk at the 1% level of the daily close deviation from the 1 USD peg of USDT, USDC and DAI, over a rolling window of 365 days, January 2022 to 23 October 2026. Data: EODHD daily aggregated prices.'
+
+Keywords: 'stablecoins, value-at-risk, VaR, rolling window, quantile, peg deviation, USDT, USDC, DAI'
+
+Author: 'Daniel Traian Pele'
+
+Submitted: 'Sunday, 1 November 2026'
+
+Datafile: 'EODHD daily prices in the course repository (data/market)'
+
+Output: 'ba_l5_rollvar.pdf'

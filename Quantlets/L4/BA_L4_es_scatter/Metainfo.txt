@@ -1,0 +1,15 @@
+Name of QuantLet: 'BA_L4_es_scatter'
+
+Published in: 'IoT & Blockchain (MDBI, FABIZ, ASE)'
+
+Description: 'Bitcoin, 1 January 2020 to 18 September 2026: on each day beyond the forecast 2.5% quantile, the realised loss against the ES 2.5% predicted the day before, for the Normal VaR on 250 days and for GARCH(1,1)-t; mean and median ratio of loss to predicted ES.'
+
+Keywords: 'Expected Shortfall, backtesting, tail risk, GARCH, Student-t, Bitcoin'
+
+Author: 'Daniel Traian Pele'
+
+Submitted: 'Sunday, 1 November 2026'
+
+Datafile: 'EODHD daily prices in the course repository (data/market)'
+
+Output: 'ba_l4_es_scatter.pdf'

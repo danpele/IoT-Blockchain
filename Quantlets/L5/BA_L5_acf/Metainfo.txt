@@ -1,0 +1,15 @@
+Name of QuantLet: 'BA_L5_acf'
+
+Published in: 'IoT & Blockchain (MDBI, FABIZ, ASE)'
+
+Description: 'Autocorrelation function, lags 1 to 30 days, of the daily close deviations of USDT, USDC and DAI from the 1 USD peg, 1 January 2021 to 23 October 2026, with the band of no autocorrelation at the 5% level. Data: EODHD daily aggregated prices.'
+
+Keywords: 'stablecoins, peg deviation, autocorrelation, persistence, half-life, AR(1), USDT, USDC, DAI'
+
+Author: 'Daniel Traian Pele'
+
+Submitted: 'Sunday, 1 November 2026'
+
+Datafile: 'EODHD daily prices in the course repository (data/market)'
+
+Output: 'ba_l5_acf.pdf'

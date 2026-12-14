@@ -1,0 +1,15 @@
+Name of QuantLet: 'BA_L1_value_activity'
+
+Published in: 'IoT & Blockchain (MDBI, FABIZ, ASE)'
+
+Description: 'Monthly means of Bitcoin market value against transactions per day on log-log scales, November 2014 to October 2025, coloured by year, with the correlation of the logs and the slope (elasticity) of the log-log line.'
+
+Keywords: 'Bitcoin, market value, transactions, elasticity, log-log regression, Metcalfe law, on-chain data'
+
+Author: 'Daniel Traian Pele'
+
+Submitted: 'Sunday, 1 November 2026'
+
+Datafile: 'Blockchain Research Center (BRC): daily on-chain series of eleven coins, November 2014 to 8 October 2025, in the course repository (data/onchain)'
+
+Output: 'ba_l1_value_activity.pdf'

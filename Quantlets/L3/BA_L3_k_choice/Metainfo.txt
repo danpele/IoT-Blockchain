@@ -1,0 +1,15 @@
+Name of QuantLet: 'BA_L3_k_choice'
+
+Published in: 'IoT & Blockchain (MDBI, FABIZ, ASE)'
+
+Description: 'Number of constituents chosen at 35 quarterly reselections, 2018 to 2026, by the first rise of the AIC (ECRIX), the global minimum (EFCRIX) and a smoothed six-month polynomial rule; number of coins passing the liquidity rule.'
+
+Keywords: 'CRIX, number of constituents, AIC, smoothing, liquidity rule, index reconstitution'
+
+Author: 'Daniel Traian Pele'
+
+Submitted: 'Saturday, 7 November 2026'
+
+Datafile: 'EODHD daily prices and USD volumes of ten coins (data/market) and Coin Metrics Community API current supply (data/indices/coin_supply_coinmetrics.csv)'
+
+Output: 'ba_l3_k_choice.pdf'
